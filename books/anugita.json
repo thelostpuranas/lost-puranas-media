@@ -1,0 +1,145 @@
+{
+  "crop": "720:900:0:0",
+  "pages": [
+    {
+      "t": 0,
+      "text": "\"Keshav... I have forgotten the Gita.\" Arjun himself said this."
+    },
+    {
+      "t": 6,
+      "text": "Arjun asked Krishna to tell him the Gita again. Shri Krishna's answer surprised everyone."
+    },
+    {
+      "t": 18,
+      "text": "The Mahabharata war was over. Krishna was getting ready to return to Dwarka."
+    },
+    {
+      "t": 24,
+      "text": "But before he left, Arjun came to him."
+    },
+    {
+      "t": 27,
+      "text": "\"The divine form you showed me, I still remember it.\""
+    },
+    {
+      "t": 36,
+      "text": "\"But your words have faded from my mind.\""
+    },
+    {
+      "t": 42,
+      "text": "The wisdom that had put courage back into Arjun on the battlefield was lost."
+    },
+    {
+      "t": 48,
+      "text": "Shri Krishna embraced Arjun."
+    },
+    {
+      "t": 51,
+      "text": "\"You did not take care of what I gave you. This saddened me.\""
+    },
+    {
+      "t": 57,
+      "text": "\"To speak it again in that same way is no longer possible.\""
+    },
+    {
+      "t": 63,
+      "text": "But Krishna did not leave his friend with nothing. He told him an ancient story."
+    },
+    {
+      "t": 69,
+      "text": "The truth was the same, but the words were new."
+    },
+    {
+      "t": 72,
+      "text": "This second teaching is called the Anugita."
+    },
+    {
+      "t": 78,
+      "text": "Arjun had forgotten, but Krishna had not forgotten that his friend was still searching for the way."
+    }
+  ],
+  "moral": "Good lessons must be looked after, or they slip away. And a true friend keeps helping you, even when you make a mistake.",
+  "words": [
+    {
+      "word": "Gita",
+      "means": "Krishna's teaching to Arjun on the battlefield of Kurukshetra."
+    },
+    {
+      "word": "Anugita",
+      "means": "The second teaching Krishna gave Arjun after the war. 'Anu' means 'after'."
+    },
+    {
+      "word": "Keshav",
+      "means": "A name of Krishna."
+    },
+    {
+      "word": "Dwarka",
+      "means": "Krishna's city by the sea."
+    }
+  ],
+  "talk": [
+    "Arjun forgot something very important. How do you remember the things you learn?",
+    "Krishna was sad but still helped Arjun. What does that tell you about friendship?"
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "q": "What did Arjun forget?",
+      "options": [
+        "His bow",
+        "The Gita",
+        "The way to Dwarka"
+      ],
+      "answer": 1,
+      "why": "\"Keshav... I have forgotten the Gita.\"",
+      "page": 1
+    },
+    {
+      "type": "choice",
+      "q": "What did Arjun still remember?",
+      "options": [
+        "Krishna's divine form",
+        "Every word of the Gita",
+        "Nothing at all"
+      ],
+      "answer": 0,
+      "why": "He still remembered the divine form Krishna showed him.",
+      "page": 5
+    },
+    {
+      "type": "choice",
+      "q": "How did Krishna teach Arjun again?",
+      "options": [
+        "He repeated the Gita",
+        "He told an ancient story",
+        "He wrote a book"
+      ],
+      "answer": 1,
+      "why": "Krishna told him an ancient story with new words.",
+      "page": 11
+    },
+    {
+      "type": "choice",
+      "q": "What is the second teaching called?",
+      "options": [
+        "Anugita",
+        "Ramayana",
+        "Vishwaroop"
+      ],
+      "answer": 0,
+      "why": "This second teaching is called the Anugita.",
+      "page": 13
+    },
+    {
+      "type": "order",
+      "q": "Put the story in order.",
+      "items": [
+        "The war ends",
+        "Arjun says he forgot the Gita",
+        "Krishna is saddened",
+        "Krishna tells the Anugita"
+      ],
+      "why": "Krishna found a new way to help his friend."
+    }
+  ]
+}

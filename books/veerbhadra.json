@@ -1,0 +1,40 @@
+{
+  "pages": [
+    { "t": 0, "text": "Do you know which avatar was born from Mahadev's rage? An avatar that fell upon a yagna like doomsday." },
+    { "t": 10, "text": "His name was Veerbhadra. And his birth begins with a father's ego." },
+    { "t": 18, "text": "Daksha Prajapati, son of Brahma and father of Sati. He never liked that his daughter had married an ascetic, Mahadev." },
+    { "t": 29, "text": "One day Daksha held a grand yagna. Everyone was invited, except one: Mahadev." },
+    { "t": 36, "text": "When Sati heard, she set out uninvited for her father's home." },
+    { "t": 40.5, "text": "Mahadev stopped her: \"Don't go, Sati. You will be insulted there.\" But a daughter's heart wouldn't listen." },
+    { "t": 47.5, "text": "Sati reached the yagna. Every god had a share there, except Mahadev. Before the whole assembly, Daksha began insulting Mahadev." },
+    { "t": 58, "text": "Sati could not bear it. She said: \"This body you gave birth to, I will no longer keep.\"" },
+    { "t": 65, "text": "And with the fire of yoga, she gave up her body right there." },
+    { "t": 69, "text": "The news reached Kailash. Mahadev sat silent. And then his eyes opened." },
+    { "t": 75.5, "text": "In rage, he tore a strand from his matted hair and struck it hard upon the mountain. The earth split open." },
+    { "t": 82.5, "text": "And from that hair rose Veerbhadra. A thousand arms, eyes like fire, and weapons in his hands." },
+    { "t": 90.5, "text": "\"Destroy Daksha's yagna.\"" },
+    { "t": 93, "text": "Veerbhadra fell upon the yagna with his ganas. The sacred fire was put out." },
+    { "t": 98, "text": "Then Veerbhadra stood before Daksha, and with one stroke struck his head from his body." },
+    { "t": 105.5, "text": "The gods begged Mahadev for forgiveness. And Mahadev, whose rage was doomsday, had compassion just as great." },
+    { "t": 114, "text": "He gave Daksha life again, and placed a goat's head on his body." },
+    { "t": 119.5, "text": "So the Daksha who had scorned Mahadev as an ascetic was given a second life by Mahadev's compassion." }
+  ],
+  "moral": "Daksha's pride and insults brought great sorrow. But Mahadev showed that even after great anger, forgiveness can give someone a second chance.",
+  "words": [
+    { "word": "Yagna", "means": "A sacred fire ceremony where offerings are made." },
+    { "word": "Mahadev", "means": "\"The Great God\", a name of Shiva." },
+    { "word": "Ganas", "means": "Shiva's followers and attendants." },
+    { "word": "Kailash", "means": "The mountain where Shiva lives." }
+  ],
+  "talk": [
+    "Mahadev told Sati not to go, but she went anyway. Why do you think she did?",
+    "Mahadev was very angry, but he still forgave Daksha. Is it hard to forgive someone who hurt you?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who was not invited to Daksha's yagna?", "options": ["Brahma", "Mahadev", "Sati"], "answer": 1, "why": "Everyone was invited, except one: Mahadev.", "page": 4 },
+    { "type": "choice", "q": "What did Mahadev warn Sati about?", "options": ["She would be insulted there", "The yagna fire would hurt her", "Her father had left home"], "answer": 0, "why": "He said: \"Don't go, Sati. You will be insulted there.\"", "page": 6 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Daksha insults Mahadev at the yagna", "Veerbhadra rises from Mahadev's hair", "Daksha gets a goat's head and a second life"], "why": "The insult led to Sati's death, Mahadev's rage made Veerbhadra, and in the end compassion gave Daksha a second life." },
+    { "type": "choice", "q": "Where did Veerbhadra come from?", "options": ["The yagna fire", "The sky above Kailash", "A strand of Mahadev's hair"], "answer": 2, "why": "Mahadev struck a strand of his matted hair on the mountain, and from that hair rose Veerbhadra.", "page": 12 },
+    { "type": "choice", "q": "What head was placed on Daksha's body?", "options": ["A lion's head", "A goat's head", "An elephant's head"], "answer": 1, "why": "Mahadev gave Daksha life again, and placed a goat's head on his body.", "page": 17 }
+  ]
+}

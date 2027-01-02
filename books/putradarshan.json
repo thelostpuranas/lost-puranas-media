@@ -1,0 +1,153 @@
+{
+  "crop": "720:900:0:0",
+  "pages": [
+    {
+      "t": 0,
+      "text": "There was one night in the Mahabharata when all the dead warriors came back alive."
+    },
+    {
+      "t": 9,
+      "text": "Years after the war, in a forest by the Ganga, lived three old people."
+    },
+    {
+      "t": 15,
+      "text": "Dhritarashtra, Gandhari, and Kunti."
+    },
+    {
+      "t": 21,
+      "text": "Gandhari had lost a hundred sons."
+    },
+    {
+      "t": 24,
+      "text": "And Kunti still cried out Karna's name."
+    },
+    {
+      "t": 30,
+      "text": "One day the sage Ved Vyas came. \"Tonight, you will see your children.\""
+    },
+    {
+      "t": 39,
+      "text": "Vyas stepped into the Ganga. The water roared..."
+    },
+    {
+      "t": 45,
+      "text": "...and they rose from the waves."
+    },
+    {
+      "t": 48,
+      "text": "Bhishma. Duryodhan. All of them."
+    },
+    {
+      "t": 54,
+      "text": "There was no anger in any heart. No hatred."
+    },
+    {
+      "t": 60,
+      "text": "That night, Gandhari saw her hundred sons."
+    },
+    {
+      "t": 69,
+      "text": "The five Pandavas met their eldest brother, Karna."
+    },
+    {
+      "t": 75,
+      "text": "On the battlefield they had killed each other. That night, they forgave everything."
+    },
+    {
+      "t": 81,
+      "text": "They held each other until dawn."
+    },
+    {
+      "t": 87,
+      "text": "Then, at sunrise, they returned to the Ganga."
+    },
+    {
+      "t": 90,
+      "text": "If you got one night, who would you bring back?"
+    }
+  ],
+  "moral": "Anger and fighting end, but love stays. Forgiving each other brings peace to the heart.",
+  "words": [
+    {
+      "word": "Ganga",
+      "means": "India's holiest river."
+    },
+    {
+      "word": "Ved Vyas",
+      "means": "The great sage who wrote the Mahabharata."
+    },
+    {
+      "word": "Putradarshan",
+      "means": "'Seeing one's sons', the name of this part of the Mahabharata."
+    },
+    {
+      "word": "Forgive",
+      "means": "To let go of anger at someone who hurt you."
+    }
+  ],
+  "talk": [
+    "The warriors forgave each other. Is it easy or hard to forgive someone? Why?",
+    "If you could spend one night with someone you miss, who would it be?"
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "q": "Where did the three old people live?",
+      "options": [
+        "In a palace",
+        "In a forest by the Ganga",
+        "On a mountain"
+      ],
+      "answer": 1,
+      "why": "In a forest by the Ganga lived three old people.",
+      "page": 2
+    },
+    {
+      "type": "choice",
+      "q": "Whose name did Kunti still cry out?",
+      "options": [
+        "Arjun's",
+        "Karna's",
+        "Bhishma's"
+      ],
+      "answer": 1,
+      "why": "Kunti still cried out Karna's name.",
+      "page": 5
+    },
+    {
+      "type": "choice",
+      "q": "Where did the warriors come from?",
+      "options": [
+        "The sky",
+        "The waves of the Ganga",
+        "The forest"
+      ],
+      "answer": 1,
+      "why": "They rose from the waves.",
+      "page": 8
+    },
+    {
+      "type": "choice",
+      "q": "What did the warriors do that night?",
+      "options": [
+        "Fought again",
+        "Forgave each other",
+        "Went to sleep"
+      ],
+      "answer": 1,
+      "why": "That night, they forgave everything.",
+      "page": 13
+    },
+    {
+      "type": "order",
+      "q": "Put the story in order.",
+      "items": [
+        "Vyas visits the old people",
+        "Vyas steps into the Ganga",
+        "The warriors rise from the waves",
+        "They return at sunrise"
+      ],
+      "why": "One night of peace after a great war."
+    }
+  ]
+}

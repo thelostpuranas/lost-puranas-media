@@ -1,0 +1,36 @@
+{
+  "pages": [
+    { "t": 0, "text": "Brahma hid all of Krishna's friends. They say something wondrous happened in Vrindavan that day." },
+    { "t": 7.5, "text": "Little Krishna had slain Aghasura, the giant python demon." },
+    { "t": 12.5, "text": "In the sky, the gods were showering flowers and singing his praise. And from Brahmalok above, Brahma was watching it all." },
+    { "t": 22.5, "text": "A question rose in his mind: \"The boy who grazes cows, who plays with cowherds, is he truly God? I want to see his leela.\"" },
+    { "t": 32.5, "text": "It was noon. On the bank of the Yamuna, Krishna sat down to eat with his friends." },
+    { "t": 38.5, "text": "Krishna in the middle, and the cowherd boys all around, like the petals of a lotus. Everyone was sharing each other's food." },
+    { "t": 48, "text": "Then someone noticed: the calves had grazed far off into the forest." },
+    { "t": 53, "text": "Krishna said, \"You keep eating, I'll go find them.\" And with a bite of curd rice in his hand, he walked into the forest." },
+    { "t": 61, "text": "This was the moment Brahma had been waiting for." },
+    { "t": 65, "text": "With his maya, he first made all the calves vanish. Then came back to the Yamuna, and all the cowherd boys too, he hid them all in a cave, in deep sleep." },
+    { "t": 75.5, "text": "Krishna searched the forest for the calves. Not one was found." },
+    { "t": 80.5, "text": "He came back to the Yamuna bank, and stopped. No one was there. No friend, no calf. Just half-eaten leaf plates, and silence." },
+    { "t": 91.5, "text": "And evening was falling. In Vrindavan, every mother stood at her door, waiting for her child to come home." },
+    { "t": 99, "text": "But what happened that evening shook even Brahma himself. Part two is coming." }
+  ],
+  "moral": "Even the wise can doubt. Sharing with friends, like Krishna and the cowherd boys, makes a meal a celebration.",
+  "words": [
+    { "word": "Leela", "means": "The divine play of God, the wonders he does as if in a game." },
+    { "word": "Maya", "means": "A magic power that makes things seem or vanish." },
+    { "word": "Brahmalok", "means": "The world of Brahma, high above." },
+    { "word": "Vrindavan", "means": "The village by the Yamuna where little Krishna grew up." }
+  ],
+  "talk": [
+    "Brahma wanted to test whether the little cowherd was truly God. Is it all right to test someone? Why or why not?",
+    "How do you think the mothers felt waiting at their doors? What do you think Krishna will do next?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Which demon had little Krishna just slain?", "options": ["Aghasura, the python demon", "Raktabeej", "Banasura"], "answer": 0, "why": "Little Krishna had slain Aghasura, the giant python demon.", "page": 2 },
+    { "type": "choice", "q": "How did Krishna and his friends sit to eat?", "options": ["In a long line", "Like the petals of a lotus around him", "Each one alone"], "answer": 1, "why": "Krishna sat in the middle and the boys all around, like the petals of a lotus.", "page": 6 },
+    { "type": "choice", "q": "Why did Krishna go into the forest?", "options": ["To find the calves", "To pick fruit", "To meet Brahma"], "answer": 0, "why": "The calves had grazed far off, so he went to find them.", "page": 8 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Krishna goes to find the calves", "Brahma hides the calves and the boys", "Krishna finds the river bank empty"], "why": "Brahma used the moment Krishna walked into the forest." },
+    { "type": "choice", "q": "Where did Brahma hide the cowherd boys?", "options": ["In the river", "In a cave, in deep sleep", "In Brahmalok"], "answer": 1, "why": "He hid them all in a cave, in deep sleep.", "page": 10 }
+  ]
+}

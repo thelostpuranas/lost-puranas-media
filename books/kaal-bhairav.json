@@ -1,0 +1,38 @@
+{
+  "pages": [
+    { "t": 0, "text": "On Kaal Bhairav Jayanti, let me tell you a story of the day a form was born from Mahadev's rage that cut off Brahma's head." },
+    { "t": 11.5, "text": "Long ago, Brahma had not four, but five heads." },
+    { "t": 16.5, "text": "One day, swollen with pride, Brahma declared himself the greatest in creation." },
+    { "t": 22.5, "text": "And his fifth head insulted Mahadev before the whole assembly." },
+    { "t": 29, "text": "Mahadev stayed silent, but fire burned in his heart." },
+    { "t": 33.5, "text": "And from that very rage, Kaal Bhairav appeared." },
+    { "t": 36.5, "text": "A dark body, red eyes, and a trident in his hand." },
+    { "t": 40.5, "text": "Kaal Bhairav stepped forward, and with his nails, struck off Brahma's fifth head in a single stroke." },
+    { "t": 48, "text": "But then something strange happened: the severed head stuck to Kaal Bhairav's hand." },
+    { "t": 54, "text": "The sin of Brahma-hatya now followed him." },
+    { "t": 57.5, "text": "Holding that skull, Kaal Bhairav wandered through the three worlds, but it would not let go." },
+    { "t": 64, "text": "At last he reached Kashi. And the moment he set foot on Kashi's earth, the skull fell away on its own." },
+    { "t": 71, "text": "That place is called Kapal Mochan to this day." },
+    { "t": 74, "text": "Mahadev made Kaal Bhairav the Kotwal, the guardian of Kashi." },
+    { "t": 78, "text": "And they say, even today, every devotee who visits Kashi first takes Kaal Bhairav's darshan." },
+    { "t": 84.5, "text": "And since then, Brahma has had not five heads, but four. Jai Kaal Bhairav!" }
+  ],
+  "moral": "Pride, even in the greatest, does not go unanswered. And every wrong we do follows us until we truly let it go.",
+  "words": [
+    { "word": "Kaal Bhairav", "means": "A fierce form of Mahadev; Kaal means time and death." },
+    { "word": "Brahma-hatya", "means": "The great sin of killing a Brahmin, here Brahma himself." },
+    { "word": "Kotwal", "means": "The chief guard who keeps a city safe." },
+    { "word": "Darshan", "means": "Seeing a god in a temple and being seen by them." }
+  ],
+  "talk": [
+    "Brahma's fifth head spoke out of pride. Why do you think pride makes people say hurtful things?",
+    "The skull would not let go until Kaal Bhairav reached Kashi. Is there something you once did wrong that stayed on your mind? What helped you let it go?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "How many heads did Brahma have long ago?", "options": ["Four", "Five", "Seven"], "answer": 1, "why": "Long ago, Brahma had not four, but five heads.", "page": 2 },
+    { "type": "choice", "q": "What did Kaal Bhairav hold in his hand when he appeared?", "options": ["A lotus", "A trident", "A conch"], "answer": 1, "why": "A dark body, red eyes, and a trident in his hand.", "page": 7 },
+    { "type": "choice", "q": "What happened to the severed head?", "options": ["It flew back to Brahma", "It turned to gold", "It stuck to Kaal Bhairav's hand"], "answer": 2, "why": "Something strange happened: the head stuck to Kaal Bhairav's hand.", "page": 9 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Brahma's fifth head insults Mahadev", "Kaal Bhairav wanders the three worlds with the skull", "The skull falls away in Kashi"], "why": "The skull let go only when he set foot on Kashi's earth." },
+    { "type": "choice", "q": "What did Mahadev make Kaal Bhairav?", "options": ["The Kotwal of Kashi", "The king of the devas", "Brahma's charioteer"], "answer": 0, "why": "Mahadev made Kaal Bhairav the Kotwal, the guardian of Kashi.", "page": 14 }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pages": [
+    { "t": 0, "text": "Shri Krishna's enemy was such a devotee of Shiva that Shiva himself fought Krishna for him." },
+    { "t": 7.5, "text": "They say King Bali had a son, Banasura. A great warrior with a thousand arms, and Mahadev's supreme devotee." },
+    { "t": 16.5, "text": "Pleased by his devotion, Mahadev gave him a promise: \"I myself will protect your city.\"" },
+    { "t": 23.5, "text": "But as his power grew, so did Banasura's pride." },
+    { "t": 28.5, "text": "One day he said: \"No one in the three worlds is fit to fight me.\"" },
+    { "t": 34.5, "text": "They say Mahadev smiled. \"The day your palace flag falls, a warrior equal to me will stand before you.\"" },
+    { "t": 43.5, "text": "Then Banasura's daughter Usha fell in love with Shri Krishna's grandson, Aniruddh." },
+    { "t": 50, "text": "When Banasura found out, he took Aniruddh prisoner. And that same day, his palace flag broke and fell." },
+    { "t": 58.5, "text": "Shri Krishna arrived with his army to free his grandson." },
+    { "t": 62, "text": "But standing at the city gate to stop him was Mahadev himself, keeping the promise he gave his devotee." },
+    { "t": 69.5, "text": "On one side, Shiva's Pinaka. On the other, Krishna's Sharanga bow." },
+    { "t": 74, "text": "Weapon struck weapon, and the three worlds shook. The gods stood in the sky and simply watched." },
+    { "t": 81, "text": "Mid-battle, Krishna began cutting off Banasura's arms, one after another, until only four were left." },
+    { "t": 89, "text": "Then Mahadev stepped forward. \"Krishna, he is my devotee. Spare his life.\"" },
+    { "t": 95, "text": "Krishna folded his hands. \"Whoever is your devotee is mine too. You and I are not separate.\"" },
+    { "t": 102.5, "text": "And they say, in that moment, face to face on the battlefield, Hari and Hara embraced." },
+    { "t": 109.5, "text": "So this war was never between Shiva and Krishna. This war was against a devotee's pride. And to break that pride, God himself had to stand against God." }
+  ],
+  "moral": "Even a great devotee can be brought down by pride. And Shiva and Krishna showed they were never enemies: they are not separate.",
+  "words": [
+    { "word": "Pinaka", "means": "The name of Shiva's mighty bow." },
+    { "word": "Sharanga", "means": "The name of Krishna's bow." },
+    { "word": "Hari and Hara", "means": "Hari is a name of Vishnu, who came as Krishna, and Hara is a name of Shiva." },
+    { "word": "Devotee", "means": "Someone who loves and prays to a god with all their heart." }
+  ],
+  "talk": [
+    "Banasura boasted that no one was fit to fight him. What happened because of that boast?",
+    "Krishna said, \"You and I are not separate.\" What do you think he meant?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What promise did Mahadev give Banasura?", "options": ["To protect his city", "To give him a crown", "To make him live forever"], "answer": 0, "why": "Mahadev said: \"I myself will protect your city.\"", "page": 3 },
+    { "type": "choice", "q": "Who did Usha fall in love with?", "options": ["Krishna's brother", "Krishna's grandson, Aniruddh", "A prince of Lanka"], "answer": 1, "why": "Banasura's daughter Usha fell in love with Shri Krishna's grandson, Aniruddh.", "page": 7 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Banasura takes Aniruddh prisoner", "Mahadev stands at the city gate", "Hari and Hara embrace"], "why": "Krishna came to free his grandson, met Mahadev at the gate, and after the battle they embraced." },
+    { "type": "choice", "q": "What sign would show that an equal warrior had come?", "options": ["A storm", "An eclipse", "The palace flag falling"], "answer": 2, "why": "Mahadev said: \"The day your palace flag falls, a warrior equal to me will stand before you.\"", "page": 6 },
+    { "type": "choice", "q": "How many of Banasura's arms were left?", "options": ["Two", "Four", "Ten"], "answer": 1, "why": "Krishna cut off his arms one after another, until only four were left.", "page": 13 }
+  ]
+}

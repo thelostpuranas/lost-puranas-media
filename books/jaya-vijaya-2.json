@@ -1,0 +1,42 @@
+{
+  "pages": [
+    { "t": 0, "crop": "720:560:0:715", "text": "Two brothers fought Lord Vishnu for three lifetimes, because being away from Him hurt more than death." },
+    { "t": 7.5, "crop": "720:560:0:715", "text": "They were Jaya and Vijaya, the gatekeepers of Vaikuntha." },
+    { "t": 13, "text": "And their third and final birth: Shishupal and Dantavakra, both sons of Krishna's aunts." },
+    { "t": 21.5, "text": "Shishupal was born to the king of Chedi, but he was no ordinary child. He had three eyes and four arms." },
+    { "t": 29, "text": "Then a voice came from the sky: \"In whose lap this child becomes normal, that one will be his death.\"" },
+    { "t": 37, "text": "One day Krishna came. His aunt placed the baby in his lap." },
+    { "t": 41.5, "text": "And in that very moment, the third eye closed. Two arms vanished." },
+    { "t": 46, "text": "His aunt's hands trembled. She fell at Krishna's feet. \"Forgive my son.\"" },
+    { "t": 52, "text": "Krishna gave his word: \"I will forgive a hundred of his offences.\"" },
+    { "t": 56, "text": "Later, at Yudhishthira's Rajasuya yagna, before the full assembly, Shishupal began insulting Krishna." },
+    { "t": 63, "text": "One. Ten. Fifty. A hundred. Krishna kept smiling, and kept counting." },
+    { "t": 70.5, "text": "Then came the hundred and first. The Sudarshan Chakra flew." },
+    { "t": 74.5, "text": "And a light rose from Shishupal's body, and before everyone, merged into Krishna." },
+    { "t": 83.5, "text": "Hearing of Shishupal's death, Dantavakra, king of Karusha, came alone with his mace to face Krishna. \"I will avenge my brother!\"" },
+    { "t": 93.5, "text": "Mace clashed against mace. One blow of Krishna's Kaumodaki, and Dantavakra fell too." },
+    { "t": 100.5, "text": "A light rose from his body as well, and merged into Krishna." },
+    { "t": 104.5, "text": "The pain of three lifetimes ended in a single moment." },
+    { "t": 109, "crop": "720:560:0:715", "text": "Both gatekeepers of Vaikuntha had finally come home." },
+    { "t": 112.5, "crop": "720:560:0:715", "text": "But there are some, even today, whom God has never called back. The seven Chiranjeevis. Who are they? The next story is about them." }
+  ],
+  "moral": "Krishna was patient and kept his promise to forgive a hundred offences. But when someone keeps doing wrong again and again, one day it has to end.",
+  "words": [
+    { "word": "Vaikuntha", "means": "The heavenly home of Lord Vishnu." },
+    { "word": "Rajasuya yagna", "means": "A great fire ceremony a king holds to be honoured as king of kings." },
+    { "word": "Sudarshan Chakra", "means": "Krishna's spinning discus weapon." },
+    { "word": "Kaumodaki", "means": "The name of Krishna's mace." },
+    { "word": "Chiranjeevi", "means": "Someone in the old stories who lives on for ages and does not die." }
+  ],
+  "talk": [
+    "Krishna kept smiling while Shishupal insulted him. Why do you think he stayed so calm?",
+    "Krishna forgave a hundred offences. Is there a limit to how many times we should forgive someone?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What was unusual about baby Shishupal?", "options": ["He had two eyes and six arms", "He had three eyes and four arms", "He had one eye and two arms"], "answer": 1, "why": "He was no ordinary child. He had three eyes and four arms.", "page": 4 },
+    { "type": "choice", "q": "How many offences did Krishna promise to forgive?", "options": ["Ten", "Fifty", "A hundred"], "answer": 2, "why": "Krishna said: \"I will forgive a hundred of his offences.\"", "page": 9 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Shishupal's third eye closes in Krishna's lap", "Shishupal insults Krishna at the Rajasuya yagna", "Dantavakra comes to avenge his brother"], "why": "The baby changed in Krishna's lap, grew up to insult him, and after his death Dantavakra came to fight." },
+    { "type": "choice", "q": "What did Krishna use to defeat Dantavakra?", "options": ["His mace, Kaumodaki", "The Sudarshan Chakra", "A bow"], "answer": 0, "why": "One blow of Krishna's Kaumodaki, and Dantavakra fell too.", "page": 15 },
+    { "type": "choice", "q": "What happened to the light that rose from Shishupal's body?", "options": ["It flew into the sky", "It merged into Krishna", "It went into the yagna fire"], "answer": 1, "why": "Before everyone, the light merged into Krishna.", "page": 13 }
+  ]
+}

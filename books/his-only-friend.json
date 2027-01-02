@@ -1,0 +1,157 @@
+{
+  "crop": "720:900:0:0",
+  "pages": [
+    {
+      "t": 0,
+      "text": "When Karn died, the one who wept most was not his mother, not Bhishma, nor his wife..."
+    },
+    {
+      "t": 6,
+      "text": "...but his friend. Duryodhan."
+    },
+    {
+      "t": 12,
+      "text": "It was the seventeenth day of the war. From far away, Duryodhan saw Karn's chariot."
+    },
+    {
+      "t": 18,
+      "text": "But in it was only Shalya, Karn's charioteer."
+    },
+    {
+      "t": 24,
+      "text": "\"Where is Karn? Who is fighting harder on the battlefield than him? Go back to Karn!\""
+    },
+    {
+      "t": 33,
+      "text": "Shalya was silent. \"Is he wounded?\""
+    },
+    {
+      "t": 39,
+      "text": "Shalya's eyes filled with tears. \"Karn no longer needs a chariot.\""
+    },
+    {
+      "t": 45,
+      "text": "The mace fell from Duryodhan's hand."
+    },
+    {
+      "t": 48,
+      "text": "He ran barefoot across the battlefield and laid Karn's head in his lap."
+    },
+    {
+      "t": 54,
+      "text": "He wiped the mud from his friend's face. \"I came, Karn.\""
+    },
+    {
+      "t": 60,
+      "text": "\"When the whole world laughed at you, you gave me your friendship.\""
+    },
+    {
+      "t": 66,
+      "text": "\"Just once, let me be the friend who always came for you.\""
+    },
+    {
+      "t": 72,
+      "text": "That day, Karn did not get up."
+    },
+    {
+      "t": 75,
+      "text": "And Duryodhan never knew that the man he wept over was the eldest brother of the Pandavas."
+    },
+    {
+      "t": 84,
+      "text": "Karn could have been king. But he stayed Duryodhan's friend."
+    },
+    {
+      "t": 90,
+      "text": "Duryodhan did many wrong things. But the man crying that evening was just a friend."
+    },
+    {
+      "t": 99,
+      "text": "Who is the Karn of your life?"
+    }
+  ],
+  "moral": "A true friend stands by you when everyone else turns away. Even someone who does wrong can love a friend truly.",
+  "words": [
+    {
+      "word": "Charioteer",
+      "means": "The person who drives a warrior's chariot."
+    },
+    {
+      "word": "Mace",
+      "means": "A heavy club weapon. Duryodhan was a great mace fighter."
+    },
+    {
+      "word": "Shalya",
+      "means": "A king who drove Karn's chariot in the war."
+    },
+    {
+      "word": "Kurukshetra",
+      "means": "The battlefield of the Mahabharata war."
+    }
+  ],
+  "talk": [
+    "Karn and Duryodhan stood by each other. What makes someone a good friend?",
+    "Can a person who does wrong things also be a good friend? What do you think?"
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "q": "Who wept most when Karn died?",
+      "options": [
+        "His mother",
+        "Duryodhan",
+        "Bhishma"
+      ],
+      "answer": 1,
+      "why": "The one who wept most was his friend, Duryodhan.",
+      "page": 2
+    },
+    {
+      "type": "choice",
+      "q": "Who was in Karn's chariot?",
+      "options": [
+        "Shalya",
+        "Arjun",
+        "Krishna"
+      ],
+      "answer": 0,
+      "why": "In it was only Shalya, Karn's charioteer.",
+      "page": 4
+    },
+    {
+      "type": "choice",
+      "q": "What fell from Duryodhan's hand?",
+      "options": [
+        "His sword",
+        "His crown",
+        "His mace"
+      ],
+      "answer": 2,
+      "why": "The mace fell from Duryodhan's hand.",
+      "page": 8
+    },
+    {
+      "type": "choice",
+      "q": "What did Duryodhan never know?",
+      "options": [
+        "That Karn was the eldest Pandava",
+        "That Karn was a king",
+        "That Karn was hurt"
+      ],
+      "answer": 0,
+      "why": "The man he wept over was the eldest brother of the Pandavas.",
+      "page": 14
+    },
+    {
+      "type": "order",
+      "q": "Put the story in order.",
+      "items": [
+        "Duryodhan sees Shalya alone",
+        "Shalya's eyes fill with tears",
+        "Duryodhan runs barefoot",
+        "He lays Karn's head in his lap"
+      ],
+      "why": "A friend ran to his friend at the end."
+    }
+  ]
+}

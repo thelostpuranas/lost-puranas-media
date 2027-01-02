@@ -1,0 +1,38 @@
+{
+  "crop": "720:900:0:200",
+  "pages": [
+    { "t": 0, "text": "In fourteen years of exile, Lakshman never left Ram, not even for a moment." },
+    { "t": 6, "text": "Yet one day Ram had to give up that very Lakshman forever." },
+    { "t": 12, "text": "Ram ruled over Ayodhya. Then one day, an ascetic came to the palace with a message from Brahma." },
+    { "t": 24, "text": "\"No one must stay between you and me while we talk, Raghunandan. Whoever opens these doors, you must give them death.\"" },
+    { "t": 36, "text": "And at the door, Ram placed the one he trusted more than anyone: Lakshman." },
+    { "t": 45, "text": "The ascetic was no ordinary sage. He was Kaal, Time itself, come to say that Ram's work on earth was done and the gods were waiting." },
+    { "t": 60, "text": "Then Maharshi Durvasa suddenly arrived, hungry and angry. \"I must see Ram now!\"" },
+    { "t": 66, "text": "\"Or I will curse Ram, his brothers, and the whole Raghu family to burn.\"" },
+    { "t": 75, "text": "Lakshman had two paths: his own death, or the ruin of his family and kingdom." },
+    { "t": 84, "text": "Lakshman did not think twice. He chose himself, and opened the doors." },
+    { "t": 90, "text": "When Ram saw Lakshman, his heart broke." },
+    { "t": 96, "text": "Guru Vashishtha said, \"For the Raghuvanshis, leaving someone you love is the same as death.\"" },
+    { "t": 105, "text": "In a trembling voice, Ram said, \"Lakshman, I give you up.\" Lakshman kept his brother's word." },
+    { "t": 114, "text": "He walked straight to the river Saryu. There he sat in meditation, and the gods took him into the sky." },
+    { "t": 126, "text": "The one who never left Ram even for a moment left before Ram. And not long after, Ram too went to join his Lakshman." }
+  ],
+  "moral": "Keeping your word matters, even when it is hard. Lakshman chose to suffer himself so his brother and family would be safe.",
+  "words": [
+    { "word": "Mrityudand", "means": "A sentence of death as punishment." },
+    { "word": "Kaal", "means": "Time itself, which comes to end every life." },
+    { "word": "Raghuvanshi", "means": "Ram's family, the descendants of King Raghu." },
+    { "word": "Saryu", "means": "The river that flows by Ayodhya." }
+  ],
+  "talk": [
+    "Lakshman opened the door to protect everyone else. Was that brave? Why?",
+    "Ram had to keep a promise that hurt him. Have you ever kept a promise that was hard to keep?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who was the ascetic really?", "options": ["Indra", "Kaal", "Durvasa"], "answer": 1, "why": "He was Kaal, Time itself.", "page": 5 },
+    { "type": "choice", "q": "Who did Ram place at the door?", "options": ["Bharat", "Hanuman", "Lakshman"], "answer": 2, "why": "Ram placed the one he trusted more than anyone: Lakshman.", "page": 4 },
+    { "type": "choice", "q": "Which sage came hungry and angry?", "options": ["Durvasa", "Vashishtha", "Valmiki"], "answer": 0, "why": "Maharshi Durvasa suddenly arrived, hungry and angry.", "page": 6 },
+    { "type": "choice", "q": "Where did Lakshman go at the end?", "options": ["To the forest", "To Lanka", "To the river Saryu"], "answer": 2, "why": "He walked straight to the river Saryu.", "page": 13 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Kaal comes with a message from Brahma", "Lakshman guards the door", "Durvasa threatens a curse", "Lakshman goes to the river Saryu"], "why": "Lakshman gave up his life to save his family." }
+  ]
+}

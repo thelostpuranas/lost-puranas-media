@@ -1,0 +1,41 @@
+{
+  "pages": [
+    { "t": 0, "text": "A dwarf demon whose touch erases memory and knowledge." },
+    { "t": 6.5, "text": "To defeat him, Shiva raised no weapon. He began to dance." },
+    { "t": 12.5, "text": "That demon's name was Apasmara. And his story begins in the Daruka forest." },
+    { "t": 20, "text": "They say some rishis lived there; great scholars, great ascetics. And slowly, pride crept into their knowledge." },
+    { "t": 29, "text": "They came to believe yagnas and mantras were everything. No need for God." },
+    { "t": 35, "text": "Then Mahadev came to their forest as a beautiful wandering mendicant." },
+    { "t": 39.5, "text": "The rishis did not recognise him, and their pride turned into rage." },
+    { "t": 45, "text": "They performed a yagna and from its fire, sent attacks at Shiva." },
+    { "t": 49.5, "text": "First came a terrible tiger. Shiva tore it apart and made its skin his garment." },
+    { "t": 56.5, "text": "Then came a venomous serpent. Shiva made it his necklace." },
+    { "t": 62.5, "text": "And at last, from the fire, rose Apasmara, the demon of ignorance." },
+    { "t": 68.5, "text": "Then Mahadev raised his damru and appeared as Nataraja. The tandav began." },
+    { "t": 76, "text": "Fire all around. All creation echoed with the beat of the damru." },
+    { "t": 81, "text": "And with his right foot, Shiva pressed Apasmara into the ground." },
+    { "t": 87, "text": "In that moment, the rishis' pride shattered." },
+    { "t": 91, "text": "But one question remained: why didn't Shiva kill Apasmara?" },
+    { "t": 96.5, "text": "They say, if ignorance itself dies, the effort to seek knowledge ends too. So ignorance cannot be destroyed. It must be kept, every moment, beneath the foot of knowledge." },
+    { "t": 111, "text": "That is why Mahadev still dances as Nataraja, one foot on Apasmara, the other raised toward liberation." },
+    { "t": 121.5, "text": "Ignorance is not defeated by weapons, only by knowledge, music and dance." }
+  ],
+  "moral": "Knowing a lot is not enough if it makes you proud. Ignorance is beaten not by weapons but by knowledge, music and dance, so keep learning every day.",
+  "words": [
+    { "word": "Nataraja", "means": "Shiva as the Lord of Dance." },
+    { "word": "Tandav", "means": "Shiva's powerful cosmic dance." },
+    { "word": "Damru", "means": "The small two-sided hand drum Shiva holds." },
+    { "word": "Rishi", "means": "A wise sage who lives a life of prayer and learning." }
+  ],
+  "talk": [
+    "The rishis knew a lot but became proud. Can knowing a lot ever make someone unkind?",
+    "Why do you think Shiva chose to dance instead of using a weapon?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What did Apasmara's touch erase?", "options": ["Memory and knowledge", "Strength and speed", "Colour and light"], "answer": 0, "why": "He was a dwarf demon whose touch erases memory and knowledge.", "page": 1 },
+    { "type": "choice", "q": "What did Shiva do with the venomous serpent?", "options": ["Threw it into the fire", "Made it his necklace", "Let it go in the forest"], "answer": 1, "why": "Then came a venomous serpent. Shiva made it his necklace.", "page": 10 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Mahadev comes to the forest as a wandering mendicant", "A tiger comes out of the yagna fire", "Apasmara rises from the fire"], "why": "The rishis did not recognise Mahadev and sent first a tiger, then a serpent, and at last Apasmara." },
+    { "type": "choice", "q": "What did Mahadev raise when he appeared as Nataraja?", "options": ["His trident", "A lamp", "His damru"], "answer": 2, "why": "Mahadev raised his damru and appeared as Nataraja.", "page": 12 },
+    { "type": "choice", "q": "Why didn't Shiva kill Apasmara?", "options": ["Apasmara begged for mercy", "If ignorance dies, the effort to seek knowledge ends too", "Shiva's weapons could not touch him"], "answer": 1, "why": "They say, if ignorance itself dies, the effort to seek knowledge ends too.", "page": 17 }
+  ]
+}

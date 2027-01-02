@@ -1,0 +1,39 @@
+{
+  "pages": [
+    { "t": 0, "text": "They say there was a demon more dangerous than Ravan, whose life burned inside five lamps." },
+    { "t": 7, "text": "This is the story of Panchmukhi Hanuman, told for centuries in the folk tales of the Ramayana." },
+    { "t": 13.5, "text": "Ram and Lakshman lay bound at the sacrificial altar. Ahiravan's sword was already raised." },
+    { "t": 19.5, "text": "And just as it came down, a mace stopped it midway. Hanuman had arrived." },
+    { "t": 25, "text": "Hanuman swung his mace at Ahiravan. He fell... and rose again. Another blow. He rose again." },
+    { "t": 31.5, "text": "And every time he rose, somewhere in Patala, a lamp burned brighter." },
+    { "t": 37, "text": "Then Hanuman understood the secret. Five lamps burned in five directions. As long as they burned, Ahiravan could not die." },
+    { "t": 46.5, "text": "All five had to be blown out in the same instant, or they would light again." },
+    { "t": 51, "text": "But how can one mouth blow in five directions at once?" },
+    { "t": 55, "text": "Dawn was about to break. Hanuman closed his eyes, and spoke only Ram's name." },
+    { "t": 60.5, "text": "And from his one face, five faces appeared." },
+    { "t": 63.5, "text": "In the east, Hanuman himself. In the south, Narasimha. In the west, Garuda. In the north, Varaha. And facing the sky, Hayagriva." },
+    { "t": 72.5, "text": "All five faces blew at once. All five lamps went out together. And Ahiravan fell, forever." },
+    { "t": 79.5, "text": "Hanuman carried Ram and Lakshman up on his shoulders, and before leaving, made Makardhwaj king of Patala." },
+    { "t": 87, "text": "The Panchmukhi form is worshipped on the walls of millions of homes. It did not appear for decoration. It appeared to save God from death." },
+    { "t": 96.5, "text": "But one of those five faces was Narasimha's. The same Narasimha who burst from a pillar to slay Hiranyakashipu." },
+    { "t": 105.5, "text": "And who really was Hiranyakashipu? The next story is about him." }
+  ],
+  "moral": "Some problems cannot be solved by strength alone. Hanuman stopped, understood the secret, and found a new way to win.",
+  "words": [
+    { "word": "Panchmukhi", "means": "Five-faced; Hanuman's form with five faces." },
+    { "word": "Narasimha", "means": "Vishnu's form that is half man and half lion." },
+    { "word": "Garuda", "means": "The great eagle who carries Lord Vishnu." },
+    { "word": "Patala", "means": "The underworld kingdom deep below the earth." }
+  ],
+  "talk": [
+    "Hanuman had to blow out five lamps at the same time. Can you remember a problem you solved by finding a new way?",
+    "Why do you think Hanuman spoke Ram's name before the five faces appeared?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Where did Ahiravan's life burn?", "options": ["Inside five lamps", "Inside a golden box", "Inside his sword"], "answer": 0, "why": "He was a demon whose life burned inside five lamps.", "page": 1 },
+    { "type": "choice", "q": "What happened every time Ahiravan rose again?", "options": ["Drums beat louder", "A lamp burned brighter in Patala", "The earth shook"], "answer": 1, "why": "Every time he rose, somewhere in Patala, a lamp burned brighter.", "page": 6 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Hanuman stops Ahiravan's sword with his mace", "Five faces appear from Hanuman's one face", "Hanuman makes Makardhwaj king of Patala"], "why": "Hanuman arrived just in time, found the secret of the lamps, and before leaving made Makardhwaj king." },
+    { "type": "choice", "q": "What did Hanuman speak before the five faces appeared?", "options": ["Ram's name", "His own name", "Makardhwaj's name"], "answer": 0, "why": "Hanuman closed his eyes, and spoke only Ram's name.", "page": 10 },
+    { "type": "choice", "q": "Which face looked to the south?", "options": ["Garuda", "Hayagriva", "Narasimha"], "answer": 2, "why": "In the south was Narasimha.", "page": 12 }
+  ]
+}

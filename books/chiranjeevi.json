@@ -1,0 +1,37 @@
+{
+  "crop": "720:900:0:90",
+  "pages": [
+    { "t": 0, "text": "Every day, Yamraj takes lakhs of lives. But there is one man who, for thousands of years, has been begging for death." },
+    { "t": 10.5, "text": "And Yamraj cannot take him. Who is he? And why this punishment?" },
+    { "t": 16, "text": "First, meet the eight whom Yamraj cannot touch." },
+    { "t": 21, "text": "They say Yamraj once moved toward them. Then a voice rang out: \"Stop! These are the Chiranjeevi. You do not even have the right to touch them.\"" },
+    { "t": 31.5, "text": "First, Hanuman. Blessed by Shri Ram: as long as Ram's story lives, Hanuman will live." },
+    { "t": 38.5, "text": "Second, Vibhishan, the immortal king of Lanka." },
+    { "t": 42.5, "text": "Third, King Bali, who gave everything to Vaman Bhagwan." },
+    { "t": 48, "text": "Fourth, Parshuram, an avatar of Vishnu. Guru of Bhishma, Drona and Karn." },
+    { "t": 56.5, "text": "Fifth, Ved Vyas, who wrote the Mahabharat." },
+    { "t": 60, "text": "Sixth, Kripacharya, guru of the Kauravas and the Pandavas." },
+    { "t": 64, "text": "Seventh, Markandeya, for whom Mahadev himself stopped Yamraj." },
+    { "t": 69.5, "text": "And the eighth, Ashwatthama. While they slept, he killed Draupadi's five sons. And he launched the Brahmastra at Uttara's unborn child." },
+    { "t": 79.5, "text": "Then Shri Krishna tore the gem from his forehead and gave a curse: \"With this very wound you will wander. You will beg for death, but death will never come.\"" },
+    { "t": 89, "text": "Seven became immortal by a blessing, and one by a curse. Parshuram waits. Ashwatthama still wanders. And Kalki is yet to come." }
+  ],
+  "moral": "Seven live forever because of a blessing they earned with goodness. One lives forever because of a curse he earned with cruelty. What we do decides what we carry.",
+  "words": [
+    { "word": "Chiranjeevi", "means": "One who lives for ages and ages. An immortal." },
+    { "word": "Yamraj", "means": "The god of death, also called Dharmaraj." },
+    { "word": "Brahmastra", "means": "The most powerful divine weapon, made with a mantra of Brahma." },
+    { "word": "Avatar", "means": "A form a god takes when coming down to the world." }
+  ],
+  "talk": [
+    "Ashwatthama attacked people while they were asleep and could not defend themselves. Why is that so wrong?",
+    "Which of the eight Chiranjeevi would you most like to meet, and what would you ask them?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who are the Chiranjeevi?", "options": ["The ones Yamraj cannot touch", "Yamraj's helpers", "The kings of Lanka"], "answer": 0, "why": "A voice told Yamraj: \"These are the Chiranjeevi. You do not even have the right to touch them.\"", "page": 4 },
+    { "type": "choice", "q": "Who was the guru of Bhishma, Drona and Karn?", "options": ["Parshuram", "Ved Vyas", "Kripacharya"], "answer": 0, "why": "Parshuram, an avatar of Vishnu, taught all three.", "page": 8 },
+    { "type": "choice", "q": "Who wrote the Mahabharat?", "options": ["Markandeya", "Ved Vyas", "Vibhishan"], "answer": 1, "why": "Ved Vyas is the fifth Chiranjeevi, the author of the Mahabharat.", "page": 9 },
+    { "type": "choice", "q": "Who became immortal by a curse?", "options": ["Hanuman", "King Bali", "Ashwatthama"], "answer": 2, "why": "Shri Krishna cursed him to wander with his wound and beg for death that never comes.", "page": 13 },
+    { "type": "choice", "q": "Who is yet to come?", "options": ["Kalki", "Vaman", "Markandeya"], "answer": 0, "why": "Parshuram waits, Ashwatthama wanders, and Kalki is yet to come.", "page": 14 }
+  ]
+}

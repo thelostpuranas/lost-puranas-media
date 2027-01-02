@@ -1,0 +1,33 @@
+{
+  "crop": "720:750:0:60",
+  "pages": [
+    { "t": 0, "text": "Why did Mata Parvati herself curse a devotee of Vishnu to become an asura?" },
+    { "t": 7.6, "text": "In his past life, Vritrasur was a great king. His name was Chitraketu." },
+    { "t": 14.2, "text": "Pleased by his bhakti, Bhagwan Sankarshan himself gave him darshan." },
+    { "t": 20.3, "text": "But one day, something happened that changed his next birth." },
+    { "t": 25.8, "text": "One day, travelling in his divine vimana, Chitraketu saw that among the rishis and sages, Bhagwan Shiv was seated… and on his lap sat Mata Parvati." },
+    { "t": 37.9, "text": "Seeing this, Chitraketu laughed. He said: \"The one who teaches the world detachment sits like this in an open assembly?\"" },
+    { "t": 49.6, "text": "Mahadev just smiled and stayed calm. But Mata Parvati grew angry: \"You are so proud of your vimana? Go! In your next birth, become an asura!\"" },
+    { "t": 61.6, "text": "Everyone fell silent. But Chitraketu did not protest, nor did he beg her to take back the curse. With folded hands, he accepted Mata's curse." },
+    { "t": 72.8, "text": "Then Mahadev said to Mata Parvati: \"Did you see? Devotees of Narayan fear no one. For them, heaven, liberation and hell are all the same.\"" },
+    { "t": 84.2, "text": "And in his next birth, that same Chitraketu became Vritrasur. Mata Parvati's curse changed his birth… but not his bhakti." }
+  ],
+  "moral": "Real devotion does not change in good times or bad. A curse changed Chitraketu's birth, but not his bhakti.",
+  "words": [
+    { "word": "Vimana", "means": "A flying chariot of the gods." },
+    { "word": "Detachment", "means": "Not being pulled by wants and comforts. In Sanskrit, vairagya." },
+    { "word": "Curse", "means": "Words of a great being that make something bad happen." },
+    { "word": "Bhakti", "means": "Loving devotion to God." }
+  ],
+  "talk": [
+    "Chitraketu laughed at something he did not understand. Has laughing at someone ever hurt a person you know?",
+    "Chitraketu stayed calm when he was cursed. Is it easy to stay calm when someone is angry with you?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What was Vritrasur's name in his past life?", "options": ["Chitraketu", "Indra", "Sankarshan"], "answer": 0, "why": "In his past life, Vritrasur was a great king named Chitraketu.", "page": 2 },
+    { "type": "choice", "q": "What made Chitraketu laugh?", "options": ["Mahadev sitting with Mata Parvati in an open assembly", "Indra dropping his Vajra", "A sage falling asleep"], "answer": 0, "why": "He said the one who teaches detachment should not sit like that in an open assembly.", "page": 6 },
+    { "type": "choice", "q": "What did Chitraketu do when Mata Parvati cursed him?", "options": ["He begged her to take it back", "He folded his hands and accepted it", "He cursed her back"], "answer": 1, "why": "He did not protest or beg. He folded his hands and accepted the curse.", "page": 8 },
+    { "type": "choice", "q": "For devotees of Narayan, what are heaven, liberation and hell?", "options": ["All the same", "Three different prizes", "Places to be afraid of"], "answer": 0, "why": "Mahadev said Narayan's devotees fear no one: heaven, liberation and hell are all the same to them.", "page": 9 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Chitraketu laughs at the assembly", "Mata Parvati curses him", "He is born as Vritrasur"], "why": "The curse changed his birth, but not his bhakti." }
+  ]
+}

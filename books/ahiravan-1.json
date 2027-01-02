@@ -1,0 +1,37 @@
+{
+  "pages": [
+    { "t": 1, "text": "In the Ramayana, there was one king whose realm was lovelier than heaven, but whose heart was darker than hell." },
+    { "t": 9.5, "text": "He was the king of Patala, Ahiravan." },
+    { "t": 12.5, "text": "And the deadliest night of the war of Lanka was written not by Ravan, but by this king." },
+    { "t": 18.5, "text": "One by one, Ravan's own were wiped out in the war. First his brother, Kumbhakaran, then his son, Indrajit." },
+    { "t": 27.5, "text": "Now Golden Lanka held only silence." },
+    { "t": 30.5, "text": "That night, on the edge of defeat, Ravan made his final move. He called upon Patala." },
+    { "t": 37.5, "text": "Ahiravan did not fight with a sword. He fought with illusion. He could wear anyone's face." },
+    { "t": 45, "text": "One chant of his plunged an entire army into deep sleep." },
+    { "t": 49.5, "text": "And he offered sacrifices at the feet of the goddess Mahamaya." },
+    { "t": 53.5, "text": "This time, he chose two names for his sacrifice. Ram and Lakshman." },
+    { "t": 59.5, "text": "That same night, in Ram's camp, one man woke up. Vibhishan, Ravan's own brother." },
+    { "t": 66.5, "text": "He knew what calling upon Patala meant." },
+    { "t": 70, "text": "Suddenly, the air turned cold. The torch flames began to tremble." },
+    { "t": 73.5, "text": "He ran to Ram. \"Lord, trust no one tonight. Ahiravan can come in any face. Even mine.\"" },
+    { "t": 83, "text": "And just a few hours later, Vibhishan's words were about to come true." }
+  ],
+  "moral": "Trouble does not always look like trouble; it can wear a friendly face. Staying alert and warning others, as Vibhishan did, helps keep people safe.",
+  "words": [
+    { "word": "Patala", "means": "The underworld kingdom deep below the earth." },
+    { "word": "Ramayana", "means": "The ancient epic that tells the story of Ram." },
+    { "word": "Mahamaya", "means": "A name of the great Mother Goddess." },
+    { "word": "Vibhishan", "means": "Ravan's brother, who stood on Ram's side in the war." }
+  ],
+  "talk": [
+    "Ahiravan could wear anyone's face. How can you tell if someone is truly a friend?",
+    "Vibhishan was Ravan's own brother, yet he warned Ram. Why do you think he did that?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Which kingdom did Ahiravan rule?", "options": ["Lanka", "Patala", "Kishkindha"], "answer": 1, "why": "He was the king of Patala, Ahiravan.", "page": 2 },
+    { "type": "choice", "q": "How did Ahiravan fight?", "options": ["With illusion", "With a bow", "With an army of elephants"], "answer": 0, "why": "Ahiravan did not fight with a sword. He fought with illusion.", "page": 7 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Kumbhakaran and Indrajit fall in the war", "Ravan calls upon Patala", "Vibhishan warns Ram"], "why": "Ravan lost his own one by one, then called upon Patala, and Vibhishan ran to warn Ram that same night." },
+    { "type": "choice", "q": "Which two names did Ahiravan choose for his sacrifice?", "options": ["Hanuman and Sugriv", "Vibhishan and Angad", "Ram and Lakshman"], "answer": 2, "why": "This time, he chose two names for his sacrifice: Ram and Lakshman.", "page": 10 },
+    { "type": "choice", "q": "What did Vibhishan tell Ram?", "options": ["Run to Patala", "Trust no one tonight", "Wake the army at dawn"], "answer": 1, "why": "He said: \"Lord, trust no one tonight. Ahiravan can come in any face.\"", "page": 14 }
+  ]
+}

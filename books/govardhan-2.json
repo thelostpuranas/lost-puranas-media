@@ -1,0 +1,39 @@
+{
+  "crop": "720:320:0:0",
+  "pages": [
+    { "t": 0, "text": "But up in heaven... \"A mere cowherd's child will insult the gods?\" And Indra sent over Braj the clouds of doom!" },
+    { "t": 11.5, "text": "Twist number four: seven days, one finger. The sky turned so black that day became night." },
+    { "t": 19, "text": "Lightning cracked, torrential rain fell, storms ripped trees from the ground." },
+    { "t": 23.5, "text": "The cows cried out, the calves trembled, and all of Braj ran towards Krishna." },
+    { "t": 29.5, "text": "Krishna said nothing. He simply went to Govardhan and lifted the whole mountain with one hand, the way a child lifts an umbrella." },
+    { "t": 41, "text": "\"Come, everyone, come underneath.\" All the people of Braj, the cows, the calves, all came into the mountain's shelter." },
+    { "t": 48.5, "text": "And Krishna stood like that for seven days, seven nights, without moving, never tired, never shook." },
+    { "t": 55, "text": "It is said that in those seven days no one felt hunger or thirst. Everyone was lost in Krishna's smile and his flute." },
+    { "t": 63, "text": "That is why Krishna is called Giridhari. Govardhandhari." },
+    { "t": 68, "text": "Twist number five: Indra's defeat, and the name Govinda. For seven days Indra emptied the whole sky, yet not a single drop fell on anyone in Braj." },
+    { "t": 79.5, "text": "Then Indra understood: this cowherd was no ordinary boy. His pride broke, the rain stopped, and Indra himself came down and fell at Krishna's feet." },
+    { "t": 89, "text": "With him came Surabhi, the wish-fulfilling cow. Together they bathed Krishna in a sacred abhishek, and gave him a name: Govinda, Lord of the cows." },
+    { "t": 98, "text": "Krishna forgave Indra, and gently set Govardhan back in its place." },
+    { "t": 104.5, "text": "Twist number six: a stone that became God. From that day, Braj saw Govardhan not as a mountain, but as a form of God Himself." },
+    { "t": 113.5, "text": "The parikrama began, and saints settled here to meditate. It is said Chaitanya Mahaprabhu also worshipped a Govardhan stone." },
+    { "t": 122, "text": "And even today, in many Vaishnava homes, this stone is worshipped like Thakur Ji." }
+  ],
+  "moral": "Real strength is calm and protects others. Krishna held the mountain for everyone, then forgave the one who caused the storm.",
+  "words": [
+    { "word": "Giridhari", "means": "\"The one who holds the mountain\", a name of Krishna." },
+    { "word": "Govinda", "means": "\"Lord of the cows\", the name Indra and Surabhi gave Krishna." },
+    { "word": "Surabhi", "means": "The heavenly cow who can grant wishes." },
+    { "word": "Abhishek", "means": "A holy bath given to God with water or milk." }
+  ],
+  "talk": [
+    "Indra was angry and sent a storm, but Krishna forgave him. Is it easy to forgive someone who was unkind to you?",
+    "Krishna let everyone, even the calves, shelter under the mountain. How can we look after others when things are scary?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What did Indra send over Braj?", "options": ["Clouds of doom and heavy rain", "A fire", "An army"], "answer": 0, "why": "Indra sent the clouds of doom; the sky turned black with lightning and rain.", "page": 1 },
+    { "type": "choice", "q": "How did Krishna lift Govardhan?", "options": ["With a rope", "With one hand, like an umbrella", "With help from Indra"], "answer": 1, "why": "He lifted the whole mountain with one hand, the way a child lifts an umbrella.", "page": 5 },
+    { "type": "choice", "q": "For how long did Krishna hold the mountain?", "options": ["One hour", "Seven days and seven nights", "One year"], "answer": 1, "why": "He stood like that for seven days and seven nights.", "page": 7 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Indra sends the storm", "Krishna lifts Govardhan", "Indra falls at Krishna's feet"], "why": "Indra's pride broke when not a drop fell on Braj." },
+    { "type": "choice", "q": "What does the name Govinda mean?", "options": ["Lord of the cows", "King of heaven", "Holder of the flute"], "answer": 0, "why": "Indra and Surabhi named Krishna Govinda, Lord of the cows.", "page": 12 }
+  ]
+}

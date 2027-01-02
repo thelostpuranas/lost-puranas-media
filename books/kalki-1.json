@@ -1,0 +1,40 @@
+{
+  "crop": "720:760:0:250",
+  "pages": [
+    { "t": 0, "text": "On the day dharma stands on its last leg, Parshuram's greatest wait will end, and so will Kaliyug." },
+    { "t": 12, "text": "On a mountain peak, Parshuram sits in meditation, with his axe beside him." },
+    { "t": 21, "text": "Bhishma, Drona and Karna all learned war at his feet." },
+    { "t": 30, "text": "But below, the earth has changed. Wealth has become dharma, and kings have become robbers." },
+    { "t": 39, "text": "The truthful stand alone. The bull of dharma, which once stood on four legs, now trembles on one." },
+    { "t": 48, "text": "Kali, the demon of adharma, rules the world." },
+    { "t": 51, "text": "Then one night, in a small village, a child is born." },
+    { "t": 60, "text": "At that very moment, on the mountain, Parshuram's eyes open after ages. \"He has come.\"" },
+    { "t": 69, "text": "One day the boy, Kalki, climbs that mountain and stands before the sage." },
+    { "t": 75, "text": "Parshuram looks into his eyes. \"I have waited for you for ages.\"" },
+    { "t": 81, "text": "The knowledge of war he never fully gave to anyone, he gives to his last disciple." },
+    { "t": 87, "text": "Kalki prays to Mahadev, and from Kailash come three gifts:" },
+    { "t": 93, "text": "Devdatt, the white horse; a shining sword; and a parrot who knows all three worlds." },
+    { "t": 102, "text": "Under a black sky, Kalki rides out on his white horse." },
+    { "t": 108, "text": "Before him stands Kali's army, like darkness, as far as the eye can see. Beside him, Parshuram, axe raised." },
+    { "t": 117, "text": "They say more Chiranjeevi will fight in that war, and one who has wandered for ages: Ashwatthama." },
+    { "t": 132, "text": "But which side will he choose in the final war?" }
+  ],
+  "moral": "Good things are worth waiting for. Parshuram waited ages for the right student, and when Kalki came, he gave him everything he knew.",
+  "words": [
+    { "word": "Kaliyug", "means": "The dark age we live in, when goodness is at its weakest." },
+    { "word": "Parshuram", "means": "A warrior sage and avatar of Vishnu who carries an axe and lives forever." },
+    { "word": "Chiranjeevi", "means": "One who lives forever, until the end of this age." },
+    { "word": "Dharma", "means": "Doing what is right; here shown as a bull standing on four legs." }
+  ],
+  "talk": [
+    "Parshuram waited ages for his last student. What would you wait a long time for?",
+    "The bull of dharma stood on fewer legs as people stopped doing right. What small thing helps it stand?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who taught Bhishma, Drona and Karna?", "options": ["Parshuram", "Kalki", "Brahma"], "answer": 0, "why": "Bhishma, Drona and Karna all learned war at his feet.", "page": 2 },
+    { "type": "choice", "q": "How many legs was the bull of dharma standing on?", "options": ["Four", "Two", "One"], "answer": 2, "why": "It once stood on four legs, and now trembles on one.", "page": 4 },
+    { "type": "choice", "q": "Who sent Kalki three gifts?", "options": ["Indra", "Mahadev", "Kali"], "answer": 1, "why": "Kalki prays to Mahadev, and from Kailash come three gifts.", "page": 11 },
+    { "type": "choice", "q": "What could Kalki's parrot do?", "options": ["Know all three worlds", "Breathe fire", "Fly to the moon"], "answer": 0, "why": "A parrot who knows all three worlds.", "page": 12 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Parshuram meditates on the mountain", "A child is born in a village", "Kalki learns from Parshuram", "Kalki rides out against Kali's army"], "why": "Parshuram's long wait ends when Kalki comes to him." }
+  ]
+}

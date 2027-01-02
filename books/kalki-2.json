@@ -1,0 +1,39 @@
+{
+  "crop": "720:620:0:660",
+  "pages": [
+    { "t": 0, "text": "Cursed by Krishna… In Kalki's war, whose side will he choose?" },
+    { "t": 6, "text": "On one side, Kalki and Parshuram. On the other, Kali's dark army. And in the middle stood Ashwatthama." },
+    { "t": 14, "text": "The conch roared, and the war began." },
+    { "t": 17, "text": "The white horse Devdatt tore through the army." },
+    { "t": 21, "text": "Parshuram's axe flashed. Hanuman ji's mace shook the earth." },
+    { "t": 26, "text": "Then came Kali's two commanders, the twin demons, Kok and Vikok." },
+    { "t": 32, "text": "Kalki struck, both fell, and rose again. Struck again, alive again." },
+    { "t": 38, "text": "As long as the two held each other, no weapon in the world could kill them." },
+    { "t": 44, "text": "Then Brahma's voice came from the sky: \"Separate them, and strike both at once.\"" },
+    { "t": 51, "text": "Kalki leapt between them, pulled them apart, and in a single moment, struck both together." },
+    { "t": 57, "text": "This time, Kok and Vikok did not rise." },
+    { "t": 60, "text": "And then Ashwatthama took his final step. They say, after a curse of thousands of years, he finally chose to stand on dharma." },
+    { "t": 70, "text": "With that same wound on his forehead, he fought beside Kalki, as if atoning for every sin." },
+    { "t": 77, "text": "Kali's army scattered, and the reign of adharma broke. The bull of dharma stood on all four legs again, and a new Satyug began." },
+    { "t": 87, "text": "And it is said, the seven great rishis who will shine in the sky in the next age will include Parshuram, Kripacharya, Ved Vyas, and Ashwatthama." },
+    { "t": 97, "text": "The one who begged for death will one day become a star. Parshuram's wait is over. Ashwatthama's curse is complete." }
+  ],
+  "moral": "It is never too late to choose what is right. Even after a long curse, Ashwatthama chose dharma, and his story ended in light.",
+  "words": [
+    { "word": "Kalki", "means": "The tenth avatar of Vishnu, who comes at the end of Kali Yug on a white horse." },
+    { "word": "Devdatt", "means": "Kalki's white horse." },
+    { "word": "Satyug", "means": "The age of truth, when goodness is strongest." },
+    { "word": "Saptarishi", "means": "The seven great sages, seen in the sky as seven stars." }
+  ],
+  "talk": [
+    "Kok and Vikok could only be beaten when they were pulled apart. Why do you think they were so strong together?",
+    "Ashwatthama chose to do the right thing after a very long time. Have you ever fixed a mistake much later?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What was the name of Kalki's white horse?", "options": ["Devdatt", "Airavat", "Nandi"], "answer": 0, "why": "The white horse Devdatt tore through the army.", "page": 4 },
+    { "type": "choice", "q": "Why did Kok and Vikok keep rising again?", "options": ["They drank amrit", "They held each other", "They hid in the sky"], "answer": 1, "why": "As long as the two held each other, no weapon could kill them.", "page": 8 },
+    { "type": "choice", "q": "Whose voice told Kalki how to win?", "options": ["Shiva's", "Indra's", "Brahma's"], "answer": 2, "why": "Then Brahma's voice came from the sky.", "page": 9 },
+    { "type": "choice", "q": "On whose side did Ashwatthama fight?", "options": ["Kali's army", "Kalki's", "No one's"], "answer": 1, "why": "He fought beside Kalki, as if atoning for every sin.", "page": 13 },
+    { "type": "order", "q": "Put the story in order.", "items": ["The conch roared and the war began", "Kok and Vikok rose again and again", "Kalki pulled them apart and struck both", "A new Satyug began"], "why": "Kalki beat the twin demons, and dharma returned." }
+  ]
+}

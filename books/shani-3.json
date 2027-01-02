@@ -1,0 +1,36 @@
+{
+  "pages": [
+    { "t": 0, "text": "Hanuman ji leapt into Lanka and found Shani Dev there, bound in chains." },
+    { "t": 7, "text": "Shani Dev's gaze had already fallen on Ravan. And after that day, Hanuman came to Lanka searching for Sita Mata." },
+    { "t": 16.5, "text": "Ravan's soldiers captured him, and as punishment, wrapped cloth around his tail, poured oil on it and set it on fire." },
+    { "t": 24.5, "text": "But Hanuman did not stop. With his tail ablaze, he leapt from palace to palace, and golden Lanka began to burn." },
+    { "t": 35, "text": "Through the flames, a voice came from beneath the ground: \"Is anyone there? Get me out of here!\"" },
+    { "t": 42.5, "text": "Hanuman went down. In a dark dungeon, hanging upside down in chains, was Shani Dev." },
+    { "t": 49.5, "text": "Ever since the day his gaze fell on Ravan, Ravan had kept him locked here." },
+    { "t": 56.5, "text": "Hanuman broke the chains in a single pull." },
+    { "t": 60, "text": "Shani Dev's broken leg, his wounded body, all of it was burning with pain. So Hanuman rubbed oil on his wounds, to give him relief." },
+    { "t": 69.5, "text": "Shani Dev's eyes filled with tears. He said to Hanuman, \"From today, whoever takes your name, my gaze will never weigh heavy on them.\"" },
+    { "t": 80.5, "text": "And as he turned, Shani Dev looked back at Lanka, just once." },
+    { "t": 85, "text": "They say, that moment, the fire roared and golden Lanka turned to ash." },
+    { "t": 91.5, "text": "So the Ravan who kept the planets beneath his feet saw his Lanka burn from a single glance of that same planet." },
+    { "t": 99.5, "text": "And that is why, even today, on Saturdays people offer oil to Shani Dev and take Hanuman ji's name." }
+  ],
+  "moral": "Kindness to someone in pain is never forgotten. And what we do to others comes back to us.",
+  "words": [
+    { "word": "Dungeon", "means": "A dark prison under the ground." },
+    { "word": "Sita Mata", "means": "Mother Sita, Ram's wife, whom Ravan carried away." },
+    { "word": "Ablaze", "means": "Burning with fire." },
+    { "word": "Hanuman ji", "means": "The mighty vanar devotee of Ram. \"Ji\" is added out of respect." }
+  ],
+  "talk": [
+    "Lanka was already burning, but Hanuman still went down to help a stranger. Why do you think he did?",
+    "Why do people offer oil to Shani Dev and say Hanuman's name on Saturdays?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What did Ravan's soldiers do to Hanuman's tail?", "options": ["Tied it to a tree", "Wrapped it in cloth, poured oil and set it on fire", "Cut it off"], "answer": 1, "why": "As punishment, they set his tail on fire.", "page": 3 },
+    { "type": "choice", "q": "Where did Hanuman find Shani Dev?", "options": ["On the throne steps", "In a dark dungeon, hanging upside down", "In the sky"], "answer": 1, "why": "In a dark dungeon, hanging upside down in chains, was Shani Dev.", "page": 6 },
+    { "type": "choice", "q": "What did Hanuman rub on Shani Dev's wounds?", "options": ["Oil", "Water", "Sandalwood"], "answer": 0, "why": "He rubbed oil on his wounds to give him relief.", "page": 9 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Hanuman breaks the chains", "Shani Dev makes a promise to Hanuman", "Shani Dev looks back and Lanka turns to ash"], "why": "His single glance back finished golden Lanka." },
+    { "type": "choice", "q": "What did Shani Dev promise Hanuman?", "options": ["To give him a palace", "His gaze would never weigh heavy on whoever takes Hanuman's name", "To fight Ravan with him"], "answer": 1, "why": "\"From today, whoever takes your name, my gaze will never weigh heavy on them.\"", "page": 10 }
+  ]
+}

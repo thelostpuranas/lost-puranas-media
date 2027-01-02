@@ -1,0 +1,33 @@
+{
+  "crop": "720:750:0:60",
+  "pages": [
+    { "t": 0, "text": "Indra came to kill Vritrasur. So why was that same asura telling Indra: \"Pick up your Vajra!\"" },
+    { "t": 8.2, "text": "In the middle of the battle, one blow from Vritrasur knocked Indra's Vajra to the ground." },
+    { "t": 15.4, "text": "Both armies were watching. Indra, in shame, did not dare to pick it up." },
+    { "t": 21.7, "text": "Then a voice called out: \"Indra, this is no time to grieve. Pick up your Vajra.\"" },
+    { "t": 29.3, "text": "That voice was Vritrasur's. And he knew this very Vajra would take his life." },
+    { "t": 37.1, "text": "So why didn't he stop Indra? Before this, Vritrasur had prayed to the Lord." },
+    { "t": 43.7, "text": "He said: \"Prabhu, just as baby birds who cannot yet fly wait for their mother, in the same way, I am waiting for you.\"" },
+    { "t": 54.9, "text": "He did not want the kingdom of heaven. He only wanted to serve the Lord." },
+    { "t": 60.8, "text": "And then Indra said to the same asura standing before him: \"Today I understand. You are the Lord's supreme devotee.\"" },
+    { "t": 69.8, "text": "But did you know? The curse to become an asura was given to Vritrasur by Mata Parvati herself. But why?" }
+  ],
+  "moral": "A true devotee is not afraid, even of death. Vritrasur did not want heaven or victory, only to be with the Lord.",
+  "words": [
+    { "word": "Vajra", "means": "Indra's thunderbolt, the weapon of the king of the gods." },
+    { "word": "Asura", "means": "A demon, one of the enemies of the gods." },
+    { "word": "Prabhu", "means": "Lord. A loving way to call God." },
+    { "word": "Devotee", "means": "Someone who loves God and wants to serve Him." }
+  ],
+  "talk": [
+    "Vritrasur told his own enemy to pick up his weapon. Why do you think he did that?",
+    "Indra felt ashamed when his Vajra fell. What helps you get up again after you fail?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What knocked Indra's Vajra to the ground?", "options": ["One blow from Vritrasur", "A storm", "Indra threw it away"], "answer": 0, "why": "In the middle of the battle, one blow from Vritrasur knocked it down.", "page": 2 },
+    { "type": "choice", "q": "What did Vritrasur tell Indra to do?", "options": ["Run away", "Pick up his Vajra", "Give him heaven"], "answer": 1, "why": "\"Indra, this is no time to grieve. Pick up your Vajra.\"", "page": 4 },
+    { "type": "choice", "q": "Vritrasur said he waited for the Lord like…", "options": ["Baby birds waiting for their mother", "A king waiting for his army", "A farmer waiting for rain"], "answer": 0, "why": "Just as baby birds who cannot yet fly wait for their mother, he was waiting for the Lord.", "page": 7 },
+    { "type": "choice", "q": "What did Vritrasur really want?", "options": ["The kingdom of heaven", "To serve the Lord", "Indra's Vajra"], "answer": 1, "why": "He did not want the kingdom of heaven. He only wanted to serve the Lord.", "page": 8 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Vritrasur knocks the Vajra down", "Vritrasur tells Indra to pick it up", "Indra calls him the Lord's supreme devotee"], "why": "Even his enemy saw how great his devotion was." }
+  ]
+}

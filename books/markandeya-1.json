@@ -1,0 +1,36 @@
+{
+  "pages": [
+    { "t": 0, "text": "One day, no one on earth died. Because that day, Yamraj himself was dead." },
+    { "t": 8, "text": "And this story begins with a sixteen-year-old devotee." },
+    { "t": 12.5, "text": "They say Rishi Mrikandu and his wife Marudvati had no children. For years they did fierce penance to Lord Shiva." },
+    { "t": 22, "text": "At last, one day, Mahadev appeared, and asked a question no parent should ever be asked." },
+    { "t": 31.5, "text": "\"Tell me, what kind of son do you want? A son who lives a long life but has no wisdom,\"" },
+    { "t": 39.5, "text": "\"or a son who is deeply wise, a great devotee, but lives only sixteen years?\"" },
+    { "t": 47, "text": "The parents' eyes filled with tears. On one side, a long life. On the other, wisdom. It was a hard choice, but they chose the wise son." },
+    { "t": 57, "text": "Time came, and a son was born to them: Markandeya." },
+    { "t": 60.5, "text": "Radiant from childhood, a knower of the Vedas, and Mahadev's devoted bhakt." },
+    { "t": 67, "text": "His parents watched him with love every moment, but with every passing year, the fear in their hearts grew." },
+    { "t": 76, "text": "They never told Markandeya this secret." },
+    { "t": 78.5, "text": "Then came his fifteenth birthday. But his mother sat in a corner, quietly crying." },
+    { "t": 88, "text": "Markandeya asked, \"Today is a happy day, why are you crying?\"" },
+    { "t": 92.5, "text": "And then his mother told him the truth. \"Son, you have only one year left.\" Part two is coming." }
+  ],
+  "moral": "A short life lived with wisdom and devotion can be worth more than a long one without them.",
+  "words": [
+    { "word": "Yamraj", "means": "The god of death, who comes with a noose for each life." },
+    { "word": "Penance", "means": "Hard prayer and giving things up, to ask God for something." },
+    { "word": "Bhakt", "means": "A devotee, someone who loves and prays to God." },
+    { "word": "Vedas", "means": "The oldest holy books of the Hindus." }
+  ],
+  "talk": [
+    "If you were Markandeya's parents, which son would you have chosen? Why?",
+    "His parents kept a sad secret to protect him. Was that right?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who were Markandeya's parents?", "options": ["Rishi Mrikandu and Marudvati", "Vasudev and Devaki", "Ravan and Mandodari"], "answer": 0, "why": "Rishi Mrikandu and his wife Marudvati had no children for years.", "page": 3 },
+    { "type": "choice", "q": "What choice did Mahadev give the parents?", "options": ["A rich son or a poor son", "A long life without wisdom, or a wise son who lives sixteen years", "A son or a daughter"], "answer": 1, "why": "It was a question no parent should ever be asked.", "page": 5 },
+    { "type": "choice", "q": "Which son did they choose?", "options": ["The long-lived son", "The wise son", "They did not choose"], "answer": 1, "why": "It was a hard choice, but they chose the wise son.", "page": 7 },
+    { "type": "order", "q": "Put the story in order.", "items": ["The parents do penance to Shiva", "Markandeya is born", "His mother tells him the truth"], "why": "On his fifteenth birthday, she told him he had one year left." },
+    { "type": "choice", "q": "Why was his mother crying on his fifteenth birthday?", "options": ["She was tired", "He had only one year left", "She lost something"], "answer": 1, "why": "\"Son, you have only one year left.\"", "page": 14 }
+  ]
+}

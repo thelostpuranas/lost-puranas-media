@@ -1,0 +1,37 @@
+{
+  "pages": [
+    { "t": 0, "text": "The Shivling was trembling, and the very next moment, it burst open." },
+    { "t": 5, "text": "Out of it came Kalantaka Mahadev. And that day, the god of death himself died." },
+    { "t": 11, "text": "Fire of doomsday in his eyes, trident in his hand, and before him stood Yamraj, his noose still wrapped around the Shivling." },
+    { "t": 21, "text": "\"Yamraj, you dare to touch my devotee, and you dare to bind me?\"" },
+    { "t": 26.5, "text": "Yamraj tried to say something, but there was no time." },
+    { "t": 30, "text": "Mahadev raised his foot, and with a single blow, struck Yamraj to the ground. The god of death lay lifeless right there." },
+    { "t": 38.5, "text": "Markandeya was still clinging to the Shivling, tears streaming from his eyes. His penance had won." },
+    { "t": 48, "text": "But after that day, something strange began on earth. No one was dying. Not the old, not the sick." },
+    { "t": 57.5, "text": "Creation's balance was breaking. Then all the gods came to Mahadev's feet." },
+    { "t": 62, "text": "\"Lord, without death, this creation cannot go on. Give Yamraj his life back.\"" },
+    { "t": 69, "text": "Mahadev grew calm, and gave Yamraj life again." },
+    { "t": 74.5, "text": "But on one condition: \"Markandeya will be sixteen forever. Death will never touch him.\"" },
+    { "t": 83, "text": "And from that day, Mahadev was called Kalantaka, the one who ends even death." },
+    { "t": 89, "text": "So the boy whose life was written as only sixteen years, his devotion defeated death itself." },
+    { "t": 96, "text": "Om Tryambakam Yajamahe." }
+  ],
+  "moral": "True devotion is stronger than fear, even the fear of death. And every part of creation, even death, has its place.",
+  "words": [
+    { "word": "Shivling", "means": "The sacred stone form in which Shiva is worshipped." },
+    { "word": "Kalantaka", "means": "\"The ender of death\", a name of Shiva." },
+    { "word": "Noose", "means": "A loop of rope. Yamraj throws his noose to take a life." },
+    { "word": "Om Tryambakam", "means": "The first words of the Mahamrityunjaya mantra, a prayer to Shiva for protection from death." }
+  ],
+  "talk": [
+    "The gods asked Mahadev to bring death back. Why does the world need death?",
+    "Markandeya held on to the Shivling even when he was afraid. What do you hold on to when you are scared?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who came out of the Shivling?", "options": ["Kalantaka Mahadev", "Yamraj", "Brahma"], "answer": 0, "why": "The Shivling burst open and out came Kalantaka Mahadev.", "page": 2 },
+    { "type": "choice", "q": "What was wrapped around the Shivling?", "options": ["A snake", "Yamraj's noose", "A garland"], "answer": 1, "why": "Yamraj stood with his noose still wrapped around the Shivling.", "page": 3 },
+    { "type": "choice", "q": "What went wrong on earth after Yamraj died?", "options": ["No one was dying", "The rivers dried up", "The sun stopped"], "answer": 0, "why": "No one was dying, not the old, not the sick. Creation's balance was breaking.", "page": 8 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Mahadev strikes Yamraj down", "The gods ask for Yamraj's life back", "Markandeya becomes sixteen forever"], "why": "Mahadev gave Yamraj life again on one condition." },
+    { "type": "choice", "q": "What does the name Kalantaka mean?", "options": ["The one who dances", "The one who ends even death", "The blue-throated one"], "answer": 1, "why": "From that day, Mahadev was called Kalantaka, the one who ends even death.", "page": 13 }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "pages": [
+    { "t": 0, "text": "The Tulsi that is dearest to Lord Vishnu should never be offered to Mahadev, because Tulsi's husband was slain by Mahadev himself." },
+    { "t": 14.5, "text": "They say, at Indra's arrogance, Mahadev's third eye opened." },
+    { "t": 20.5, "text": "Mahadev cast the fire of that rage into the ocean, and from that very fire a child was born: Jalandhar." },
+    { "t": 27.5, "text": "Grown up, Jalandhar became the king of the asuras." },
+    { "t": 30.5, "text": "He married Vrinda, a devoted wife, and a supreme devotee of Lord Vishnu." },
+    { "t": 37, "text": "And Vrinda's devotion became Jalandhar's armour. As long as her vow stayed unbroken, no one could kill Jalandhar." },
+    { "t": 45.5, "text": "Jalandhar conquered heaven and defeated the devas. And then he dared to desire Mother Parvati." },
+    { "t": 53, "text": "The war of Mahadev and Jalandhar began. Days passed, but Jalandhar would not fall." },
+    { "t": 59, "text": "Then Lord Vishnu took Jalandhar's form and stood before Vrinda." },
+    { "t": 64.5, "text": "Vrinda saw her husband before her, and her vow was broken." },
+    { "t": 70, "text": "In that very moment, on the battlefield, one strike of Mahadev ended Jalandhar." },
+    { "t": 75, "text": "When Vrinda learned the truth, there were tears in her eyes, and fire in her voice. \"You have deceived me. May you turn to stone.\"" },
+    { "t": 85.5, "text": "And Lord Vishnu bowed his head and accepted that curse. He became the Shaligram." },
+    { "t": 92, "text": "Vrinda became sati with her husband, and from her ashes grew a plant: Tulsi." },
+    { "t": 97.5, "text": "Lord Vishnu gave his word: \"Without you, my worship will never be complete.\" That is why, even today, Tulsi is married to Shaligram." },
+    { "t": 107, "text": "But the Tulsi whose husband died at Mahadev's hands, how could she be offered to Mahadev? That is why bel leaves are offered on the Shivling, not Tulsi." }
+  ],
+  "moral": "Every offering carries its own story. Even the gods accept the price of what they do.",
+  "words": [
+    { "word": "Tulsi", "means": "Holy basil, a sacred plant dear to Lord Vishnu." },
+    { "word": "Shaligram", "means": "A sacred black stone worshipped as Lord Vishnu." },
+    { "word": "Asura", "means": "A powerful being who fights against the devas." },
+    { "word": "Bel leaves", "means": "Three-part leaves of the bel tree, offered to Mahadev." }
+  ],
+  "talk": [
+    "Lord Vishnu tricked Vrinda to end the war, and then he accepted her curse. Was he right to accept it? Why?",
+    "At your home or temple, which flowers or leaves are offered to which god? Do you know why?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Where did Mahadev cast the fire of his rage?", "options": ["Into the ocean", "Into a mountain", "Into the sky"], "answer": 0, "why": "From that very fire in the ocean, a child was born: Jalandhar.", "page": 3 },
+    { "type": "choice", "q": "What protected Jalandhar like armour?", "options": ["Indra's thunderbolt", "Vrinda's devotion", "A magic crown"], "answer": 1, "why": "As long as Vrinda's vow stayed unbroken, no one could kill Jalandhar.", "page": 6 },
+    { "type": "choice", "q": "Whose form did Lord Vishnu take to stand before Vrinda?", "options": ["Mahadev's", "Indra's", "Jalandhar's"], "answer": 2, "why": "Vrinda saw her husband before her, and her vow was broken.", "page": 9 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Jalandhar is born from Mahadev's fire", "Vrinda's vow is broken", "Tulsi grows from Vrinda's ashes"], "why": "Tulsi grew only after Jalandhar fell and Vrinda became sati." },
+    { "type": "choice", "q": "What is offered on the Shivling instead of Tulsi?", "options": ["Rose petals", "Bel leaves", "Lotus flowers"], "answer": 1, "why": "Tulsi's husband died at Mahadev's hands, so bel leaves are offered, not Tulsi.", "page": 16 }
+  ]
+}

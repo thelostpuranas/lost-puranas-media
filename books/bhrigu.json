@@ -1,0 +1,38 @@
+{
+  "crop": "720:820:0:460",
+  "pages": [
+    { "t": 0, "text": "A rishi once kicked Lord Vishnu on the chest. Who was that rishi, and why did he do it?" },
+    { "t": 9, "text": "On the banks of the river, the sages held a great yagya." },
+    { "t": 15, "text": "They asked: \"Among Brahma, Vishnu and Mahadev, who is the greatest?\" The task of finding out fell to Rishi Bhrigu." },
+    { "t": 27, "text": "First he went to Brahma, his own father, and did not even bow to him." },
+    { "t": 33, "text": "Anger flashed in Brahma's eyes. After all, his own son had insulted him." },
+    { "t": 39, "text": "Then he reached Kailash. Mahadev came forward to embrace him, but Bhrigu stepped back." },
+    { "t": 45, "text": "Mahadev's trishul rose in anger. But Mata Parvati calmed him, and Mahadev grew still." },
+    { "t": 54, "text": "Last, Bhrigu went to Vaikunth, where Lord Vishnu lay resting with Mata Lakshmi." },
+    { "t": 60, "text": "And right on Vishnu's chest, Bhrigu struck with his foot!" },
+    { "t": 66, "text": "But Lord Vishnu rose with folded hands and held the sage's foot gently." },
+    { "t": 72, "text": "He said, \"My chest is hard. Did it hurt your tender feet? I will keep the mark of your foot on my heart.\"" },
+    { "t": 87, "text": "He did not get angry at all. Bhrigu returned to the sages and told them everything." },
+    { "t": 93, "text": "Brahma showed pride and Mahadev showed anger, but Vishnu showed patience." },
+    { "t": 99, "text": "In the Trimurti, all three are one god in three forms. And true greatness is not in showing power, but in having patience." },
+    { "t": 111, "text": "But will Mata Lakshmi forgive Bhrigu? That story in the next reel." }
+  ],
+  "moral": "True greatness is patience. Vishnu answered a kick with kindness, and that is why the sages called him the greatest.",
+  "words": [
+    { "word": "Rishi", "means": "A wise sage who prays and studies for many years." },
+    { "word": "Yagya", "means": "A holy fire ceremony with prayers and offerings." },
+    { "word": "Trimurti", "means": "Brahma, Vishnu and Mahadev: the three forms of god who create, protect and end the world." },
+    { "word": "Vaikunth", "means": "Lord Vishnu's home." }
+  ],
+  "talk": [
+    "Vishnu asked if Bhrigu's foot was hurt instead of getting angry. How do you feel when someone is kind to you after you were rude?",
+    "Bhrigu tested the gods by being rude. Was that a good way to find out who was greatest?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who did Bhrigu visit first?", "options": ["Brahma", "Mahadev", "Vishnu"], "answer": 0, "why": "First he went to Brahma, his own father.", "page": 3 },
+    { "type": "choice", "q": "Who calmed Mahadev's anger?", "options": ["Mata Lakshmi", "Mata Parvati", "Nandi"], "answer": 1, "why": "Mata Parvati calmed him.", "page": 6 },
+    { "type": "choice", "q": "Where did Bhrigu kick Lord Vishnu?", "options": ["On the foot", "On the head", "On the chest"], "answer": 2, "why": "Right on Vishnu's chest, Bhrigu struck with his foot.", "page": 8 },
+    { "type": "choice", "q": "What did Vishnu show that made him the greatest?", "options": ["Patience", "Anger", "Pride"], "answer": 0, "why": "Vishnu showed patience.", "page": 12 },
+    { "type": "order", "q": "Put the story in order.", "items": ["The sages ask who is greatest", "Bhrigu does not bow to Brahma", "Mahadev's trishul rises", "Vishnu holds Bhrigu's foot gently"], "why": "Bhrigu tested all three gods, one by one." }
+  ]
+}

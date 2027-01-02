@@ -1,0 +1,36 @@
+{
+  "pages": [
+    { "t": 0, "text": "The planets of the whole universe had become the steps to Ravan's throne. But Ravan feared only one thing: Shani Dev's gaze." },
+    { "t": 11, "text": "They say, even after breaking Shani Dev's leg, Ravan's rage did not calm." },
+    { "t": 17.5, "text": "He thought: \"If the planets themselves are under my control, who can spoil my fate?\"" },
+    { "t": 24.5, "text": "He bound all nine planets in chains and laid them face down on the steps leading to his throne." },
+    { "t": 32.5, "text": "Surya, Chandra, Mangal, Shukra, Rahu, Ketu, and Shani." },
+    { "t": 41, "text": "Every morning, the king of Lanka stepped on them to sit on his throne." },
+    { "t": 46.5, "text": "But Shani, he made sure to lay on his stomach. Because Ravan knew: whoever Shani looks at directly, their fall is certain." },
+    { "t": 58.5, "text": "Years went by. Then one day, Narad Muni came to the court of Lanka. He saw the planets lying on the steps, and smiled." },
+    { "t": 68, "text": "Then he said, \"O King, what bravery is there in stepping on an enemy's back?\"" },
+    { "t": 74.5, "text": "\"Real victory is when you put your foot on his chest, and he has to watch you.\"" },
+    { "t": 81, "text": "Ravan's ego awoke. \"Well said!\" He gave the order: \"Turn Shani over!\"" },
+    { "t": 88, "text": "The soldiers turned Shani Dev face up, and the moment Ravan put his foot on his chest, Shani Dev's gaze fell straight on Ravan." },
+    { "t": 98.5, "text": "They say, from that very moment, Ravan's bad times began. And soon after, he abducted Sita." },
+    { "t": 106.5, "text": "Then one day, a vanar slipped into Lanka. Part three is coming." }
+  ],
+  "moral": "Pride makes us easy to trick. A clever word to our ego can lead us into our own fall.",
+  "words": [
+    { "word": "Gaze", "means": "A long, steady look." },
+    { "word": "Narad Muni", "means": "A wandering sage who travels between the worlds with his veena." },
+    { "word": "Ego", "means": "Thinking too much of yourself and your own greatness." },
+    { "word": "Vanar", "means": "A monkey-warrior, like Hanuman." }
+  ],
+  "talk": [
+    "Narad Muni only said a few words, and Ravan did exactly what he feared most. Why did Ravan fall for it?",
+    "Has anyone ever praised you to make you do something? How can you tell?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Where did Ravan put the nine planets?", "options": ["In a dungeon", "On the steps to his throne", "In the sky"], "answer": 1, "why": "He chained them and laid them face down on the steps to his throne.", "page": 4 },
+    { "type": "choice", "q": "Why did Ravan lay Shani on his stomach?", "options": ["So Shani could rest", "Whoever Shani looks at directly, their fall is certain", "Because Shani asked"], "answer": 1, "why": "Ravan feared only one thing: Shani Dev's gaze.", "page": 7 },
+    { "type": "choice", "q": "Who came to the court of Lanka and smiled?", "options": ["Narad Muni", "Hanuman", "Brahma"], "answer": 0, "why": "Narad Muni saw the planets on the steps, and smiled.", "page": 8 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Narad Muni praises a 'real victory'", "Ravan orders Shani turned over", "Shani Dev's gaze falls on Ravan"], "why": "Ravan's ego woke at Narad's words." },
+    { "type": "choice", "q": "What happened after Shani Dev's gaze fell on Ravan?", "options": ["Ravan became stronger", "Ravan's bad times began", "Ravan freed the planets"], "answer": 1, "why": "From that very moment, Ravan's bad times began, and soon he abducted Sita.", "page": 13 }
+  ]
+}

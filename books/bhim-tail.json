@@ -1,0 +1,40 @@
+{
+  "pages": [
+    { "t": 0.5, "text": "The strength of ten thousand elephants, and an old monkey's tail. Who won?" },
+    { "t": 7.5, "text": "Bhim was the mightiest of the Pandavas, and he was very proud of that strength." },
+    { "t": 13.5, "text": "He believed no one on this whole earth was stronger than him." },
+    { "t": 19.5, "text": "Shri Krishna knew everything, and he chose a way to break Bhim's pride." },
+    { "t": 26, "text": "One day Bhim was crossing a dense forest, when his foot struck something. A tail, lying right across the path." },
+    { "t": 36.5, "text": "He followed the tail, and under a tree sat an old, sick vanar." },
+    { "t": 43, "text": "\"Hey vanar! Move your tail, I have to go ahead!\"" },
+    { "t": 47.5, "text": "\"Son, I have grown very old. I don't even have the strength to lift my tail. You look strong... you move it.\"" },
+    { "t": 60.5, "text": "\"I won't even touch your filthy tail!\" \"Then move it with your mace.\"" },
+    { "t": 67, "text": "\"And what if my mace breaks your tail?\" \"And what if... my tail breaks your mace?\"" },
+    { "t": 76.5, "text": "Bhim's blood boiled. He put the mace under the tail and pushed with all his might, but the tail didn't move an inch." },
+    { "t": 85, "text": "Again, harder! Sweat on his brow, veins straining. Forget moving the tail, the mace itself got stuck beneath it." },
+    { "t": 93, "text": "In that moment Bhim understood: this was no ordinary vanar. \"Lord, who are you?\"" },
+    { "t": 102.5, "text": "\"Shri Ram's devotee, Hanuman.\"" },
+    { "t": 105.5, "text": "And Hanuman ji revealed his giant form, taller than the trees, like a mountain." },
+    { "t": 112.5, "text": "Bhim fell at his feet. \"Forgive me, Mahabali. I was blinded by pride in my strength.\"" },
+    { "t": 120.5, "text": "Hanuman ji smiled and blessed him." },
+    { "t": 124, "text": "By the way, Hanuman and Bhim were both sons of Pavandev. So that day, one brother broke the other brother's pride." }
+  ],
+  "moral": "Being strong is not the same as being great. Pride can blind us, so be humble and kind, even to someone who looks old and weak.",
+  "words": [
+    { "word": "Pandavas", "means": "The five brother princes in the Mahabharata." },
+    { "word": "Vanar", "means": "A monkey-like forest people in the old stories." },
+    { "word": "Mahabali", "means": "\"The very mighty one\", a name for Hanuman." },
+    { "word": "Pavan", "means": "The god of the wind." }
+  ],
+  "talk": [
+    "Bhim called the old vanar's tail filthy. How should he have spoken to him?",
+    "Why do you think Hanuman chose to look like an old, sick vanar?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What was lying across Bhim's path?", "options": ["A fallen tree", "A tail", "A sleeping lion"], "answer": 1, "why": "His foot struck something: a tail, lying right across the path.", "page": 5 },
+    { "type": "choice", "q": "What did the old vanar tell Bhim to move the tail with?", "options": ["His mace", "A rope", "A branch"], "answer": 0, "why": "The vanar said: \"Then move it with your mace.\"", "page": 9 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Bhim finds a tail across the path", "Bhim's mace gets stuck under the tail", "Hanuman reveals his giant form"], "why": "Bhim tried to move the tail, failed, and then the vanar showed who he really was." },
+    { "type": "choice", "q": "Who was the old vanar really?", "options": ["Sugriv", "Krishna", "Hanuman"], "answer": 2, "why": "He said: \"Shri Ram's devotee, Hanuman.\"", "page": 14 },
+    { "type": "choice", "q": "What did Bhim say had blinded him?", "options": ["The darkness of the forest", "Pride in his strength", "Anger at Krishna"], "answer": 1, "why": "Bhim said: \"I was blinded by pride in my strength.\"", "page": 16 }
+  ]
+}

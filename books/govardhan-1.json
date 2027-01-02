@@ -1,0 +1,39 @@
+{
+  "crop": "720:320:0:0",
+  "pages": [
+    { "t": 0, "text": "The mountain Shri Krishna held up on his finger for seven days... it is said that same mountain is shrinking a little every single day!" },
+    { "t": 11.5, "text": "Which sage's curse punished it like this? And the mountain that gave Krishna so much, what did it do to deserve a curse? I'll tell you at the very end." },
+    { "t": 25.5, "text": "Near Mathura, in the land of Braj, stands a small mountain that devotees lovingly call Giriraj Ji." },
+    { "t": 32.5, "text": "Every year, millions walk around it, on foot, barefoot, and many by lying down full-length, again and again." },
+    { "t": 41, "text": "Because in Braj, this mountain isn't stone. It is worshipped as God Himself. And its story has seven twists, each one bigger than the last. Let's begin." },
+    { "t": 51.5, "text": "Twist number one: the Giriraj parikrama. The walk around Govardhan is about twenty-one kilometres, known as the seven-kos parikrama." },
+    { "t": 61, "text": "Along the way are sacred places like Mansi Ganga and Daan Ghati. It's believed Mansi Ganga appeared from Shri Krishna's mind." },
+    { "t": 75, "text": "But the most surprising part? Devotees take even a small stone of this mountain and worship it at home as God Himself." },
+    { "t": 83, "text": "But how did a stone become God? For that we must go back to the day a little cowherd took on the king of heaven." },
+    { "t": 92, "text": "Twist number two: Indra's pride. According to the Bhagavatam, the people of Braj worshipped Indra every year, because Indra was the god of rain." },
+    { "t": 102, "text": "One day little Krishna asked Nanda Baba, \"Baba, who is this worship for?\" \"For Lord Indra, my child. He gives the rain, so crops grow and the cows get fodder.\"" },
+    { "t": 113.5, "text": "Krishna smiled. \"Baba, we are cowherds. Our cows graze on Govardhan's grass. This mountain gives us water, shade and fodder. So who truly deserves the worship?\"" },
+    { "t": 127, "text": "And all of Braj said in one voice, \"Govardhan!\"" },
+    { "t": 131, "text": "Twist number three: Annakut and Indra's rage. That year, Braj did not worship Indra." },
+    { "t": 138, "text": "The villagers cooked all kinds of dishes and piled a whole mountain of food before Govardhan. This was called Annakut." },
+    { "t": 146.5, "text": "Even today, the Govardhan Puja and Annakut the day after Diwali remember this very day. Is Govardhan Puja done in your home? What do you cook for Annakut?" }
+  ],
+  "moral": "Be thankful to what really looks after you every day: the land, the water and the animals that feed us.",
+  "words": [
+    { "word": "Giriraj", "means": "\"King of mountains\", the loving name for Govardhan hill." },
+    { "word": "Parikrama", "means": "Walking all the way around a holy place to show respect." },
+    { "word": "Annakut", "means": "\"A mountain of food\": a feast offered to Govardhan the day after Diwali." },
+    { "word": "Fodder", "means": "Grass and plants that cows eat." }
+  ],
+  "talk": [
+    "Krishna asked why Braj worshipped Indra and not the mountain that fed their cows. What in your life looks after you every day?",
+    "Does your family do Govardhan Puja or Annakut? What would you put in a mountain of food?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Where does Govardhan stand?", "options": ["Near Mathura, in Braj", "In Lanka", "On Kailash"], "answer": 0, "why": "Govardhan is a small mountain near Mathura, in the land of Braj.", "page": 3 },
+    { "type": "choice", "q": "How long is the walk around Govardhan?", "options": ["About two kilometres", "About twenty-one kilometres", "About two hundred kilometres"], "answer": 1, "why": "The seven-kos parikrama is about twenty-one kilometres.", "page": 6 },
+    { "type": "choice", "q": "Why did Braj worship Indra every year?", "options": ["He was the god of rain", "He was their king", "He gave them gold"], "answer": 0, "why": "Indra was the god of rain, so they thanked him for the crops.", "page": 10 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Krishna asks Nanda Baba who the worship is for", "All of Braj says \"Govardhan!\"", "The villagers pile a mountain of food before Govardhan"], "why": "Krishna's question made Braj thank the mountain instead." },
+    { "type": "choice", "q": "What is the mountain of food called?", "options": ["Prasad", "Annakut", "Diwali"], "answer": 1, "why": "The mountain of food piled before Govardhan was called Annakut.", "page": 15 }
+  ]
+}

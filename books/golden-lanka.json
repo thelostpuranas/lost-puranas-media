@@ -1,0 +1,38 @@
+{
+  "pages": [
+    { "t": 0, "text": "Ravan once asked Lord Shiva for a home as his dakshina, and that same home burned with his Lanka." },
+    { "t": 7.5, "text": "They say, on Kailash, Mother Parvati once said to Shiva: \"All the gods have homes. They have palaces. And you keep me here under the open sky.\"" },
+    { "t": 19.5, "text": "Shiva smiled. \"Parvati, a home is not in our destiny.\"" },
+    { "t": 25, "text": "But Parvati insisted. Once, twice, again and again." },
+    { "t": 30, "text": "At last Shiva agreed. He had Vishwakarma build a palace like no one in the three worlds had. All of gold." },
+    { "t": 40, "text": "Now the housewarming puja had to be done. And who was the greatest pandit of that time? Ravan." },
+    { "t": 48, "text": "Ravan performed the puja with every rite. And when he saw the palace, his eyes fixed on it." },
+    { "t": 55.5, "text": "After the puja, Shiva asked: \"What do you want as dakshina?\" Ravan said: \"This very palace.\"" },
+    { "t": 62, "text": "Shiva smiled. He looked at Parvati. \"Didn't I tell you? A home is not in your destiny.\"" },
+    { "t": 70, "text": "And Ravan carried that golden palace to Lanka. It became the Golden Lanka." },
+    { "t": 76, "text": "But Mother Parvati's anger awoke. She said: \"One day, I will burn it.\"" },
+    { "t": 82.5, "text": "Ages passed. Then Shiva was born as Hanuman. And they say Mother Parvati lived in Hanuman's tail." },
+    { "t": 92, "text": "When Ravan set Hanuman's tail on fire, that fire was not Hanuman's. It was Mother Parvati's." },
+    { "t": 99, "text": "And the home Ravan had asked for as dakshina, Mother Parvati turned to ash with her own hands." },
+    { "t": 107, "text": "What isn't in your destiny, however hard you fight, never becomes yours. And what belongs to another, wherever it goes, the account is always settled." },
+    { "t": 120, "text": "But why did Shiva take the form of Hanuman? That is another story." }
+  ],
+  "moral": "What is not meant for you never becomes yours, however hard you fight for it. And what you take from another is always paid back.",
+  "words": [
+    { "word": "Dakshina", "means": "A gift you give a teacher or priest to thank them." },
+    { "word": "Puja", "means": "A ceremony of prayer and offering." },
+    { "word": "Pandit", "means": "A learned person who knows the rites and scriptures." },
+    { "word": "Kailash", "means": "The mountain where Shiva and Parvati live." }
+  ],
+  "talk": [
+    "Ravan was the greatest pandit of his time, and still he asked for something that was not his. Why do you think he did that?",
+    "Have you ever wanted something that belonged to someone else? What happened?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What did Mother Parvati ask Shiva for?", "options": ["A home", "A crown", "A chariot"], "answer": 0, "why": "All the gods had palaces, and she lived under the open sky.", "page": 2 },
+    { "type": "choice", "q": "Who built the palace of gold?", "options": ["Vishwakarma", "Ravan", "Hanuman"], "answer": 0, "why": "Shiva had Vishwakarma build a palace like no one in the three worlds had.", "page": 5 },
+    { "type": "choice", "q": "What did Ravan ask for as his dakshina?", "options": ["A mountain of gold coins", "The palace itself", "Shiva's blessing"], "answer": 1, "why": "When he saw the palace his eyes fixed on it, and he said: \"This very palace.\"", "page": 8 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Vishwakarma builds the golden palace", "Ravan carries the palace to Lanka", "Hanuman's burning tail turns Lanka to ash"], "why": "The home Ravan took as dakshina was burned ages later." },
+    { "type": "choice", "q": "Whose fire burned in Hanuman's tail?", "options": ["Ravan's", "Mother Parvati's", "Vishwakarma's"], "answer": 1, "why": "They say Mother Parvati lived in Hanuman's tail, and she had promised: \"One day, I will burn it.\"", "page": 13 }
+  ]
+}

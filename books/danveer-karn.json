@@ -1,0 +1,38 @@
+{
+  "crop": "720:840:0:0",
+  "pages": [
+    { "t": 0, "text": "Lakhs of warriors fell at Kurukshetra, but only one warrior made the whole battlefield bow to his giving." },
+    { "t": 9, "text": "Karn lay on the battlefield, his chariot broken. No armour now, and only a few breaths left." },
+    { "t": 18, "text": "Then Krishna said to Arjun, \"Come, Partha.\"" },
+    { "t": 24, "text": "Dressed as a poor brahmin, Krishna came to Karn. \"Karn, I need a gift.\"" },
+    { "t": 30, "text": "Karn answered in a broken voice, \"I have nothing left to give.\"" },
+    { "t": 36, "text": "\"But how can anyone leave the door of Danveer Karn with empty hands?\" Then Karn remembered: one of his teeth was made of gold." },
+    { "t": 45, "text": "He picked up a stone, broke his own tooth, and held it out." },
+    { "t": 51, "text": "But the brahmin would not take it. It was soaked in blood." },
+    { "t": 54, "text": "Dying, Karn drew his bowstring one last time, and his last arrow struck the earth." },
+    { "t": 63, "text": "A stream of water burst out, and Karn washed the tooth clean." },
+    { "t": 69, "text": "Then the brahmin's form fell away. Shri Krishna himself stood before him. \"Ask for whatever you wish.\"" },
+    { "t": 78, "text": "\"Lord, let my last rites be done where no one has ever been cremated.\"" },
+    { "t": 84, "text": "The whole earth was searched, but no such place was found. Then Krishna held out his own palm." },
+    { "t": 90, "text": "The one the world had given nothing in life, his funeral fire burned on God's own hand." },
+    { "t": 96, "text": "That is why they call him Danveer Karn, Karn the great giver." }
+  ],
+  "moral": "A true giver finds something to give even when he has nothing left. Karn's kindness was so great that God himself honoured him.",
+  "words": [
+    { "word": "Danveer", "means": "A hero of giving, someone who never refuses anyone who asks." },
+    { "word": "Daan", "means": "A gift given freely, without wanting anything back." },
+    { "word": "Kurukshetra", "means": "The battlefield of the Mahabharata war." },
+    { "word": "Partha", "means": "Another name for Arjun, son of Pritha (Kunti)." }
+  ],
+  "talk": [
+    "Karn gave even when he was hurt and had almost nothing. What could you give someone, even on a hard day?",
+    "Why do you think Krishna gave Karn such a special honour at the end?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "How did Krishna come to Karn?", "options": ["As a king", "As a poor brahmin", "As a soldier"], "answer": 1, "why": "Dressed as a poor brahmin, Krishna came to Karn.", "page": 4 },
+    { "type": "choice", "q": "What did Karn give the brahmin?", "options": ["His golden tooth", "His bow", "His armour"], "answer": 0, "why": "He broke his own tooth, which was made of gold, and held it out.", "page": 7 },
+    { "type": "choice", "q": "How did Karn wash the tooth?", "options": ["In a river", "With his tears", "With water from his arrow"], "answer": 2, "why": "His last arrow struck the earth and a stream of water burst out.", "page": 10 },
+    { "type": "choice", "q": "Where were Karn's last rites done?", "options": ["In Hastinapur", "On Krishna's palm", "On a mountain"], "answer": 1, "why": "His funeral fire burned on God's own hand.", "page": 14 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Krishna comes as a brahmin", "Karn breaks his golden tooth", "Water bursts from the earth", "Krishna holds out his palm"], "why": "Even while dying, Karn found a way to give." }
+  ]
+}

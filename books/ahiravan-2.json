@@ -1,0 +1,42 @@
+{
+  "pages": [
+    { "t": 0, "text": "Did you know that Hanuman, who never married, had a son?" },
+    { "t": 5.5, "text": "And that night, that very son would become the biggest wall in his own father's path." },
+    { "t": 12, "text": "Vibhishan's fear came true. At midnight, wearing Vibhishan's own face, Ahiravan slipped into Ram's camp." },
+    { "t": 20, "text": "One chant, and Ram and Lakshman fell into deep sleep." },
+    { "t": 23, "text": "The earth split open, and he carried both brothers down into Patala." },
+    { "t": 28, "text": "Hanuman didn't think for a moment. He leapt straight into Patala!" },
+    { "t": 32, "text": "Through darkness, cold water and green smoke, the gate of Patala appeared. And at that gate stood a warrior." },
+    { "t": 41, "text": "\"Take one more step, and I'll end you right here!\"" },
+    { "t": 44.5, "text": "Hanuman didn't stop. The battle began. Mace clashed against mace. The walls of Patala trembled!" },
+    { "t": 51, "text": "The warrior slid like water, and struck back like lightning." },
+    { "t": 55.5, "text": "For the first time, Hanuman stepped back, because every blow was just like his own." },
+    { "t": 61.5, "text": "\"Who are you?\" \"I am Makardhwaj, son of Hanuman, the son of the wind!\"" },
+    { "t": 67, "text": "Everything froze. After burning Lanka, as Hanuman cooled his tail in the ocean, a drop of his sweat was swallowed by a giant fish. From that drop, Makardhwaj was born." },
+    { "t": 80.5, "text": "\"The one you are searching for, my son, that Hanuman is me. I am your father.\"" },
+    { "t": 88, "text": "\"You? My father? My father is Lord Ram's greatest devotee!\"" },
+    { "t": 94, "text": "Hanuman said nothing. He simply revealed his true form. His body rose to the sky. The fire of the sun in his eyes. And in his chest, Shri Ram." },
+    { "t": 104.5, "text": "The mace slipped from Makardhwaj's hand. He fell to his knees. Tears streamed from his eyes." },
+    { "t": 111, "text": "\"Father... I raised a weapon against you. I have committed adharma...\"" },
+    { "t": 116.5, "text": "But at that very moment, deep in Patala, drums were beating in Mahamaya's temple. Ram and Lakshman lay bound at the sacrificial altar." },
+    { "t": 124.5, "text": "And in Ahiravan's hand, the sword was already raised. Ahiravan smiled. \"No one can kill me... not even Hanuman himself.\"" }
+  ],
+  "moral": "Makardhwaj was brave, but when he learned the truth he admitted his mistake at once. Saying sorry when you have done wrong shows a good heart.",
+  "words": [
+    { "word": "Patala", "means": "The underworld kingdom deep below the earth." },
+    { "word": "Makardhwaj", "means": "Hanuman's son, who guarded the gate of Patala." },
+    { "word": "Adharma", "means": "Doing what is wrong, the opposite of dharma." },
+    { "word": "Mahamaya", "means": "A name of the great Mother Goddess." }
+  ],
+  "talk": [
+    "How do you think Makardhwaj felt when he found out who Hanuman really was?",
+    "Makardhwaj fought his own father without knowing it. What should we do when we find out we were wrong?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who was the warrior at the gate of Patala?", "options": ["Ahiravan", "Makardhwaj", "Vibhishan"], "answer": 1, "why": "The warrior said: \"I am Makardhwaj, son of Hanuman.\"", "page": 12 },
+    { "type": "choice", "q": "Whose face did Ahiravan wear to slip into Ram's camp?", "options": ["Vibhishan's", "Hanuman's", "Lakshman's"], "answer": 0, "why": "At midnight, wearing Vibhishan's own face, Ahiravan slipped into Ram's camp.", "page": 3 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Ahiravan carries Ram and Lakshman into Patala", "Hanuman fights the warrior at the gate", "Hanuman reveals his true form"], "why": "Hanuman leapt into Patala after the brothers, fought Makardhwaj at the gate, then showed his true form." },
+    { "type": "choice", "q": "Why did Hanuman step back for the first time?", "options": ["The warrior was a giant", "The gate was on fire", "Every blow was just like his own"], "answer": 2, "why": "Hanuman stepped back because every blow was just like his own.", "page": 11 },
+    { "type": "choice", "q": "How was Makardhwaj born?", "options": ["From a flower in the ocean", "From a drop of Hanuman's sweat swallowed by a fish", "From the fire of a yagna"], "answer": 1, "why": "A drop of Hanuman's sweat was swallowed by a giant fish, and from that drop Makardhwaj was born.", "page": 13 }
+  ]
+}

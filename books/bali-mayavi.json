@@ -1,0 +1,40 @@
+{
+  "pages": [
+    { "t": 0, "text": "Long before Shri Ram's arrow, Bali had already been beaten by one demon." },
+    { "t": 5.5, "text": "Bali, king of Kishkindha. Son of Indra. So mighty that even Ravan had lost to him." },
+    { "t": 12.5, "text": "And his younger brother, Sugriv, stayed by his side like his shadow." },
+    { "t": 17, "text": "One midnight, a roar echoed at the palace gates. It was Mayavi." },
+    { "t": 23, "text": "Son of Maya, architect of the asuras, master of darkness and illusion." },
+    { "t": 27, "text": "\"Come out, Bali! Tonight I end you!\"" },
+    { "t": 30.5, "text": "The queens begged him to stay. Sugriv begged him. But Bali stormed out roaring, and Sugriv ran after him." },
+    { "t": 37, "text": "The moment Mayavi saw Bali, he turned and fled into a dark cave hidden by grass." },
+    { "t": 42, "text": "Bali stopped at the mouth of the cave. \"Sugriv, stand guard here. Until I return, let no one inside.\" And Bali vanished into the dark." },
+    { "t": 52, "text": "One day. One month. One whole year." },
+    { "t": 55.5, "text": "Then foaming blood began to flow from the cave. Demons roared from inside, but no sound of Bali." },
+    { "t": 62.5, "text": "Sugriv's heart broke. \"My brother is dead.\" So no demon could escape, he sealed the cave with a boulder as big as a mountain." },
+    { "t": 71.5, "text": "But Bali was alive. He killed Mayavi, turned back, and the way was blocked. One kick, and the rock shattered." },
+    { "t": 78.5, "text": "He reached Kishkindha, and Sugriv sat on the throne. Sugriv fell at his feet. \"I thought you were dead...\"" },
+    { "t": 85.5, "text": "But Bali heard nothing. \"You tried to bury me alive!\"" },
+    { "t": 89, "text": "Bali drove his own brother out of the kingdom, and took his wife." },
+    { "t": 94.5, "text": "So Bali crushed the demon, but that same demon's illusion took his brother from him." },
+    { "t": 101, "text": "And there began the path that one day led to Shri Ram's arrow." }
+  ],
+  "moral": "Bali would not listen to his brother, and a misunderstanding tore their family apart. Listen first before you blame someone.",
+  "words": [
+    { "word": "Kishkindha", "means": "The kingdom of the vanars, ruled by Bali." },
+    { "word": "Indra", "means": "The king of the gods, who rules the heavens." },
+    { "word": "Maya", "means": "A great builder who made palaces and cities for the asuras." },
+    { "word": "Asura", "means": "A demon in the old stories, often an enemy of the gods." }
+  ],
+  "talk": [
+    "Sugriv sealed the cave because he thought Bali was dead. Was that the right thing to do?",
+    "What could Bali have done instead of driving his brother away?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who was Bali's younger brother?", "options": ["Sugriv", "Mayavi", "Indra"], "answer": 0, "why": "His younger brother, Sugriv, stayed by his side like his shadow.", "page": 3 },
+    { "type": "choice", "q": "Where did Mayavi run to hide?", "options": ["Into the ocean", "Into a dark cave", "Up a mountain"], "answer": 1, "why": "He turned and fled into a dark cave hidden by grass.", "page": 8 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Mayavi roars at the palace gates", "Sugriv seals the cave with a boulder", "Bali kicks the rock and it shatters"], "why": "Mayavi called Bali out, Sugriv sealed the cave after a year, and Bali broke his way out." },
+    { "type": "choice", "q": "Why did Sugriv believe Bali was dead?", "options": ["A messenger told him", "He saw Mayavi walk out", "Blood flowed from the cave and Bali made no sound"], "answer": 2, "why": "Foaming blood flowed from the cave, demons roared, but there was no sound of Bali.", "page": 11 },
+    { "type": "choice", "q": "What did Bali think Sugriv had tried to do?", "options": ["Steal his mace", "Bury him alive", "Help Mayavi escape"], "answer": 1, "why": "Bali shouted: \"You tried to bury me alive!\"", "page": 15 }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "crop": "720:320:0:0",
+  "pages": [
+    { "t": 0, "text": "Twist number seven: why is the mountain so small? Now the question every devotee wonders." },
+    { "t": 6.5, "text": "The mountain that sheltered all of Braj, why is it so small today? Old scriptures describe Govardhan as enormous. Where did it go?" },
+    { "t": 18, "text": "The answer lies in a curse, the same curse I promised you at the start." },
+    { "t": 24.5, "text": "It is said Govardhan was once the son of the mountain Dronachal, and lived on Shalmali Dweep." },
+    { "t": 31, "text": "One day the sage Pulastya arrived there. Seeing Govardhan's beauty, he said, \"Dronachal, give me this son of yours. I will take him to Kashi.\"" },
+    { "t": 43.5, "text": "Dronachal's heart broke, but fearing the sage's curse, he couldn't refuse." },
+    { "t": 48, "text": "Then Govardhan set one condition: \"O sage, wherever you set me down even once on the way, there I will stay!\"" },
+    { "t": 56, "text": "The sage agreed, and set off carrying the mountain on his palm." },
+    { "t": 60, "text": "On the way came the land of Braj. And Govardhan remembered: this is where Lord Krishna will one day play. He didn't want to leave this land." },
+    { "t": 69.5, "text": "And suddenly, he became very heavy. Just then the sage had to answer nature's call, and he set the mountain down." },
+    { "t": 77.5, "text": "When he came back to lift it, Govardhan wouldn't budge." },
+    { "t": 81, "text": "The sage shook with anger. \"You have tricked me! You will shrink a sesame seed at a time, every day!\"" },
+    { "t": 88, "text": "And it is believed that since that day Govardhan has been shrinking every day, by the size of one sesame seed." },
+    { "t": 94, "text": "But hear the true meaning of this story. Govardhan could have gone to Kashi and become great. But instead of becoming great, he chose to stay near Krishna." },
+    { "t": 103.5, "text": "In return he got a curse, but also the devotion of millions over the centuries, and the touch of Krishna's own finger." },
+    { "t": 113.5, "text": "Sometimes what looks to us like it's getting smaller is the greatest in the eyes of God. Jai Giriraj." }
+  ],
+  "moral": "Choosing to stay close to what you love can matter more than becoming big and famous.",
+  "words": [
+    { "word": "Curse", "means": "Angry words from a sage that make something bad happen." },
+    { "word": "Sage", "means": "A wise holy man who prays and meditates." },
+    { "word": "Kashi", "means": "The holy city also called Varanasi." },
+    { "word": "Sesame seed", "means": "A tiny seed, smaller than a grain of rice." }
+  ],
+  "talk": [
+    "Govardhan chose to stay near Krishna instead of becoming great in Kashi. Would you choose to be big and famous, or near the people you love?",
+    "The story says something that looks smaller can be the greatest in God's eyes. What small thing is really important to you?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Whose son was Govardhan?", "options": ["The mountain Dronachal", "King Indra", "The sage Pulastya"], "answer": 0, "why": "Govardhan was once the son of the mountain Dronachal.", "page": 4 },
+    { "type": "choice", "q": "Where did the sage want to take Govardhan?", "options": ["To Lanka", "To Kashi", "To heaven"], "answer": 1, "why": "Pulastya said, \"I will take him to Kashi.\"", "page": 5 },
+    { "type": "choice", "q": "Why did Govardhan become heavy in Braj?", "options": ["He was tired", "He wanted to stay where Krishna would play", "It started raining"], "answer": 1, "why": "He remembered Krishna would one day play in Braj and didn't want to leave.", "page": 9 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Pulastya carries Govardhan on his palm", "The sage sets the mountain down in Braj", "The sage curses Govardhan to shrink"], "why": "Govardhan wouldn't budge, so the angry sage cursed him." },
+    { "type": "choice", "q": "How much does Govardhan shrink each day?", "options": ["One metre", "The size of one sesame seed", "One stone"], "answer": 1, "why": "It is believed he shrinks by the size of one sesame seed every day.", "page": 13 }
+  ]
+}

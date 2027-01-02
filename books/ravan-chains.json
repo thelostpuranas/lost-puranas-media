@@ -1,0 +1,38 @@
+{
+  "pages": [
+    { "t": 0, "text": "The Ravan whom even the gods feared was once chained and imprisoned by a human king." },
+    { "t": 8, "text": "Ravan had set out to conquer the whole world. One after another, kings bowed before him." },
+    { "t": 15.5, "text": "Then he reached the banks of the Narmada, the city of Mahishmati." },
+    { "t": 20, "text": "Its king was Kartavirya Arjun. They say he had not one, but a thousand arms." },
+    { "t": 27.5, "text": "On the Narmada's bank, Ravan set up a Shivling and began his puja with flowers." },
+    { "t": 34, "text": "At that very moment, a little way off, Kartavirya Arjun was bathing in the river." },
+    { "t": 40, "text": "Playfully, he spread out his thousand arms and stopped the Narmada's entire flow." },
+    { "t": 46, "text": "The river began to flow backwards. The waves reached his Shivling. His flowers were all washed away." },
+    { "t": 53.5, "text": "Ravan's rage exploded. \"Who dares ruin my puja?\" He charged with his army." },
+    { "t": 60.5, "text": "But Kartavirya swung maces with his thousand arms. Ravan's army scattered." },
+    { "t": 67, "text": "And then he seized Ravan like an ant." },
+    { "t": 72.5, "text": "Ravan, conqueror of the three worlds, bound in chains, a prisoner in Mahishmati." },
+    { "t": 79.5, "text": "The news reached Ravan's grandfather, Rishi Pulastya. He came to Mahishmati himself and asked Kartavirya to free his grandson." },
+    { "t": 89, "text": "Kartavirya honoured the rishi and let Ravan go." },
+    { "t": 93.5, "text": "So the Ravan who had conquered even heaven was made a prisoner by a king of the earth." },
+    { "t": 101.5, "text": "But the king who bound Ravan, who brought his end? A rishi who is believed to be alive even today. His story is next." }
+  ],
+  "moral": "However strong you are, there is always someone stronger. Ravan, who had conquered even heaven, was caught like an ant.",
+  "words": [
+    { "word": "Shivling", "means": "A rounded stone that stands for Shiva in worship." },
+    { "word": "Puja", "means": "A ceremony of prayer and offering." },
+    { "word": "Rishi", "means": "A wise sage who lives a life of prayer and learning." },
+    { "word": "Narmada", "means": "A holy river in India." }
+  ],
+  "talk": [
+    "Ravan thought no one could beat him. How do you think he felt in chains?",
+    "Kartavirya let Ravan go to honour the rishi. Why is showing respect to elders important?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who was the king of Mahishmati?", "options": ["Kartavirya Arjun", "Rishi Pulastya", "Ravan"], "answer": 0, "why": "Its king was Kartavirya Arjun, who had a thousand arms.", "page": 4 },
+    { "type": "choice", "q": "How did Kartavirya stop the river?", "options": ["He built a dam of rocks", "He spread out his thousand arms", "He used a magic spell"], "answer": 1, "why": "Playfully, he spread out his thousand arms and stopped the Narmada's entire flow.", "page": 7 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Ravan begins his puja by the Narmada", "The river washes away Ravan's flowers", "Rishi Pulastya asks for Ravan's freedom"], "why": "Ravan's puja was ruined by the backward-flowing river, he was chained, and his grandfather came to free him." },
+    { "type": "choice", "q": "Who asked Kartavirya to free Ravan?", "options": ["Ravan's brother", "Ravan's son", "Ravan's grandfather, Rishi Pulastya"], "answer": 2, "why": "Rishi Pulastya came to Mahishmati himself and asked Kartavirya to free his grandson.", "page": 13 },
+    { "type": "choice", "q": "Why did Ravan's rage explode?", "options": ["He lost his crown", "His puja was ruined", "It started to rain"], "answer": 1, "why": "His flowers were washed away and he shouted: \"Who dares ruin my puja?\"", "page": 9 }
+  ]
+}

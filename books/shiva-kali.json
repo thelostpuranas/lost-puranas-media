@@ -1,0 +1,36 @@
+{
+  "pages": [
+    { "t": 0, "text": "Lord Shiva, whose single rage makes creation tremble: why did he lie beneath Mahakali's feet?" },
+    { "t": 8, "text": "This story begins with a demon who was almost impossible to kill. His name was Raktabeej." },
+    { "t": 16, "text": "For every drop of his blood that fell to the earth, that many new Raktabeejs were born." },
+    { "t": 21.5, "text": "Goddess Durga was fighting him, but with every blow, the demons grew instead of falling." },
+    { "t": 28.5, "text": "Then from the Devi's forehead appeared Kali. Dark skin, red eyes, wild hair, and her tongue out." },
+    { "t": 37, "text": "She drank Raktabeej's blood before it could touch the earth, and Raktabeej was finished forever." },
+    { "t": 44, "text": "But even after the war was won, Mahakali's rage would not calm. She kept dancing, and with every step the earth began to crack." },
+    { "t": 53, "text": "The gods were afraid. \"Who will save creation now?\" They all called on Mahadev." },
+    { "t": 59, "text": "And they say, Mahadev raised no weapon, fought no battle. He simply lay down quietly in Mahakali's path." },
+    { "t": 69, "text": "Mid-dance, Kali's foot fell on someone. She looked down, and she stopped." },
+    { "t": 75, "text": "It was her own husband, Mahadev." },
+    { "t": 78.5, "text": "They say in that moment, in shame, her tongue came out. Her rage melted, and creation was saved." },
+    { "t": 87, "text": "So the rage that no weapon could stop, Mahadev stopped just by lying down." },
+    { "t": 94, "text": "Because the scriptures say, without Shakti, even Shiva is only a corpse, and without Shiva, Shakti is incomplete." }
+  ],
+  "moral": "Some anger cannot be stopped by fighting. Calm and love can stop what no weapon can.",
+  "words": [
+    { "word": "Raktabeej", "means": "A demon whose every drop of blood became a new demon." },
+    { "word": "Mahakali", "means": "The fierce form of the Goddess who appeared from Durga's forehead." },
+    { "word": "Mahadev", "means": "\"The great god\", a name of Shiva." },
+    { "word": "Shakti", "means": "The power of the Goddess, the energy that makes everything move." }
+  ],
+  "talk": [
+    "Mahadev did not fight Kali. He lay down in her path. Why do you think that worked when weapons could not?",
+    "When someone you love is very angry, what helps them calm down?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What happened when a drop of Raktabeej's blood touched the earth?", "options": ["A new Raktabeej was born", "A flower grew", "The earth shook"], "answer": 0, "why": "For every drop that fell, that many new Raktabeejs were born.", "page": 3 },
+    { "type": "choice", "q": "Where did Kali appear from?", "options": ["The ocean", "The Devi's forehead", "A mountain"], "answer": 1, "why": "Then from the Devi's forehead appeared Kali.", "page": 5 },
+    { "type": "choice", "q": "How did Kali finish Raktabeej?", "options": ["She trapped him in a cave", "She drank his blood before it touched the earth", "She turned him to stone"], "answer": 1, "why": "No blood reached the earth, so no new demons were born.", "page": 6 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Kali defeats Raktabeej", "Kali keeps dancing and the earth cracks", "Mahadev lies down in her path"], "why": "Her rage stayed after the war, until her foot fell on Mahadev." },
+    { "type": "choice", "q": "How did Mahadev stop Kali's rage?", "options": ["With his trident", "By lying down in her path", "By calling the other gods"], "answer": 1, "why": "He raised no weapon and fought no battle. He simply lay down.", "page": 9 }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "crop": "720:900:0:0",
+  "pages": [
+    {
+      "t": 0,
+      "text": "One by one, the Pandavas fell on the way. But Yudhishthir never looked back. Why?"
+    },
+    {
+      "t": 9,
+      "text": "Thirty-six years after the war, the Pandavas gave up their kingdom."
+    },
+    {
+      "t": 15,
+      "text": "Five brothers, Draupadi... and a dog set out on their last journey, up the Himalaya."
+    },
+    {
+      "t": 24,
+      "text": "Draupadi fell first. Bheem wept. \"What was her fault?\""
+    },
+    {
+      "t": 33,
+      "text": "Yudhishthir kept walking. \"She loved Arjun more than the rest of us.\""
+    },
+    {
+      "t": 39,
+      "text": "Then Sahadev fell. \"He had pride in his wisdom.\""
+    },
+    {
+      "t": 45,
+      "text": "Then Arjun. \"He said he would destroy every enemy in one day. He could not.\""
+    },
+    {
+      "t": 54,
+      "text": "Then Bheem. \"Brother... I was your favourite!\" \"You were proud of your strength, and you did not think of others' hunger.\""
+    },
+    {
+      "t": 66,
+      "text": "They had won Kurukshetra, but they could not win against their own faults."
+    },
+    {
+      "t": 72,
+      "text": "Only Yudhishthir was left, with the dog. Then Indra's chariot came down to take him to heaven."
+    },
+    {
+      "t": 81,
+      "text": "\"Dogs cannot enter heaven,\" said Indra. \"But this dog stays here.\""
+    },
+    {
+      "t": 84,
+      "text": "\"Then I stay here too. This dog has followed me all the way, trusting me. I will not leave it.\""
+    },
+    {
+      "t": 99,
+      "text": "Then the dog changed. It was Dharma himself, Yudhishthir's own father."
+    },
+    {
+      "t": 108,
+      "text": "Yudhishthir had passed his last test, through that dog."
+    },
+    {
+      "t": 111,
+      "text": "Who is it that you would not leave, even for heaven?"
+    }
+  ],
+  "moral": "Being loyal to those who trust you matters more than any reward, even heaven.",
+  "words": [
+    {
+      "word": "Swarg",
+      "means": "Heaven, the home of the gods."
+    },
+    {
+      "word": "Dharma",
+      "means": "Doing what is right. It is also the name of the god of righteousness, Yudhishthir's father."
+    },
+    {
+      "word": "Indra",
+      "means": "King of the gods, who rides a heavenly chariot."
+    },
+    {
+      "word": "Himalaya",
+      "means": "The great snowy mountains in the north of India."
+    }
+  ],
+  "talk": [
+    "Yudhishthir chose a dog over heaven. Would you have done the same? Why?",
+    "Each brother fell because of one fault. What small habit would you like to change?"
+  ],
+  "quiz": [
+    {
+      "type": "choice",
+      "q": "Who came on the last journey with the Pandavas?",
+      "options": [
+        "A horse",
+        "A dog",
+        "An elephant"
+      ],
+      "answer": 1,
+      "why": "Five brothers, Draupadi and a dog set out.",
+      "page": 3
+    },
+    {
+      "type": "choice",
+      "q": "Who fell first?",
+      "options": [
+        "Bheem",
+        "Arjun",
+        "Draupadi"
+      ],
+      "answer": 2,
+      "why": "Draupadi fell first.",
+      "page": 4
+    },
+    {
+      "type": "choice",
+      "q": "Why would Yudhishthir not go into heaven?",
+      "options": [
+        "He was scared",
+        "He would not leave the dog",
+        "He was too tired"
+      ],
+      "answer": 1,
+      "why": "\"This dog has followed me, trusting me. I will not leave it.\"",
+      "page": 12
+    },
+    {
+      "type": "choice",
+      "q": "Who was the dog really?",
+      "options": [
+        "Dharma, his father",
+        "Krishna",
+        "Indra"
+      ],
+      "answer": 0,
+      "why": "The dog was Dharma himself, Yudhishthir's own father.",
+      "page": 13
+    },
+    {
+      "type": "order",
+      "q": "Put the story in order.",
+      "items": [
+        "The Pandavas leave their kingdom",
+        "The brothers fall one by one",
+        "Indra's chariot comes",
+        "The dog becomes Dharma"
+      ],
+      "why": "Yudhishthir's loyalty was his last test."
+    }
+  ]
+}

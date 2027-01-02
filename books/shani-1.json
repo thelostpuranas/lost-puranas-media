@@ -1,0 +1,35 @@
+{
+  "pages": [
+    { "t": 0, "text": "Why does Shani Dev limp? Because one day, Ravan broke his leg." },
+    { "t": 7, "text": "They say Lanka was celebrating that day. Queen Mandodari was about to give birth to Ravan's son, the son who would later be called Meghnad." },
+    { "t": 18, "text": "Ravan was not just a warrior, but a great astrologer too." },
+    { "t": 22, "text": "He knew that if, at the moment of birth, all nine planets sat in the eleventh house, his son would be unbeatable. Almost immortal." },
+    { "t": 31.5, "text": "And Ravan did what no one had ever imagined. He ordered the nine planets: \"All of you, sit in the eleventh house. Now!\"" },
+    { "t": 39.5, "text": "Afraid of Ravan's power, the planets obeyed. Surya, Chandra, Mangal, all went and took their places." },
+    { "t": 47.5, "text": "But there was one planet that never lets fate bow completely. Shani." },
+    { "t": 53, "text": "At the exact moment of birth, Shani Dev stretched out one leg and placed it in the twelfth house." },
+    { "t": 61, "text": "Meghnad was born. Powerful, but not immortal." },
+    { "t": 65, "text": "Ravan saw the birth chart, and his rage exploded. \"The leg you used to ruin my son's fate, that very leg I will break!\"" },
+    { "t": 73.5, "text": "He raised his mace and with all his strength, smashed it on Shani Dev's leg. The leg broke." },
+    { "t": 80, "text": "And they say, from that day to this, Shani Dev walks with a limp." },
+    { "t": 85.5, "text": "But Ravan's rage was not yet calm. What he did next was even more terrible. Part two is coming." }
+  ],
+  "moral": "Even the strongest king cannot order fate to bow. Trying to force it only brings more trouble.",
+  "words": [
+    { "word": "Shani Dev", "means": "The god of the planet Saturn, who gives each person the fruit of their deeds." },
+    { "word": "Astrologer", "means": "Someone who reads the planets and stars to tell about a life." },
+    { "word": "Meghnad", "means": "Ravan's son, who later became a great warrior." },
+    { "word": "Mace", "means": "A heavy club used as a weapon." }
+  ],
+  "talk": [
+    "Ravan wanted his son to be unbeatable, so he forced the planets. Was that a good way to love his son?",
+    "Shani Dev did not obey out of fear. When is it right to say no to someone powerful?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "Who was about to be born in Lanka?", "options": ["Meghnad", "Hanuman", "Vibhishan"], "answer": 0, "why": "Queen Mandodari was about to give birth to the son later called Meghnad.", "page": 2 },
+    { "type": "choice", "q": "Where did Ravan order the nine planets to sit?", "options": ["The first house", "The eleventh house", "The twelfth house"], "answer": 1, "why": "If all nine sat in the eleventh house, his son would be almost immortal.", "page": 5 },
+    { "type": "choice", "q": "What did Shani Dev do at the moment of birth?", "options": ["He ran away", "He stretched one leg into the twelfth house", "He bowed to Ravan"], "answer": 1, "why": "He placed one leg in the twelfth house, so Meghnad was not immortal.", "page": 8 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Ravan orders the planets into the eleventh house", "Shani Dev stretches out one leg", "Ravan breaks Shani Dev's leg"], "why": "Ravan's rage came when he saw the birth chart." },
+    { "type": "choice", "q": "What did Ravan use to break Shani Dev's leg?", "options": ["A sword", "His mace", "A rock"], "answer": 1, "why": "He raised his mace and smashed it on Shani Dev's leg.", "page": 11 }
+  ]
+}

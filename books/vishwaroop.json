@@ -1,0 +1,39 @@
+{
+  "crop": "720:750:0:60",
+  "pages": [
+    { "t": 0, "text": "Everyone knows Krishna showed Arjun his Vishwaroop. But very few know what Arjun truly saw." },
+    { "t": 11, "text": "Kurukshetra. Two armies face to face. The conches have sounded." },
+    { "t": 16, "text": "And standing between them, Arjun drops the Gandiv." },
+    { "t": 20, "text": "Before him: Bhishma, Guru Drona, his own brothers." },
+    { "t": 25, "text": "One question in his heart: \"Who are you, really? Show me that form.\"" },
+    { "t": 33, "text": "Krishna smiles: \"These eyes cannot see me. I give you divine sight.\"" },
+    { "t": 41, "text": "The next moment, before Arjun stood a form. No beginning, no end." },
+    { "t": 48, "text": "Like a thousand suns blazing at once. Endless faces, endless eyes, endless arms." },
+    { "t": 55, "text": "In that one body: all the gods, all the worlds, the whole universe." },
+    { "t": 61, "text": "But then Arjun saw something that stopped his breath: Krishna's vast, terrifying mouths. And rushing into them: Dhritarashtra's sons, Bhishma, Drona and Karn." },
+    { "t": 75, "text": "Like rivers into the sea, all the warriors poured into that mouth. Some already crushed between the teeth." },
+    { "t": 84, "text": "The war hadn't even begun." },
+    { "t": 90, "text": "Then a voice: \"I am Time, the destroyer of worlds. All of them are already slain. You only be the instrument.\"" },
+    { "t": 100, "text": "Trembling, Arjun bowed: \"I saw you only as my friend. 'O Krishna, O Yadav, O friend', I called you so often, without a thought. Forgive me. Show me the form I knew.\"" },
+    { "t": 115, "text": "In a blink, Krishna was the smiling friend again." },
+    { "t": 122, "text": "The God who can swallow the universe, for his devotee, becomes a charioteer." }
+  ],
+  "moral": "God is our friend, and also far greater than anything we can imagine. Arjun loved Krishna as a friend, and bowed to him as the Lord.",
+  "words": [
+    { "word": "Vishwaroop", "means": "The universal form: the whole universe seen inside God." },
+    { "word": "Gandiv", "means": "Arjun's great bow." },
+    { "word": "Divine sight", "means": "Special eyes given by God, to see what normal eyes cannot." },
+    { "word": "Kurukshetra", "means": "The battlefield of the Mahabharata war." }
+  ],
+  "talk": [
+    "Arjun let his bow fall when he saw his family and teachers on the other side. How do you think he felt?",
+    "Arjun said \"Forgive me\" to his best friend. When have you said sorry to a friend?"
+  ],
+  "quiz": [
+    { "type": "choice", "q": "What did Arjun let fall on the battlefield?", "options": ["His crown", "His bow, the Gandiv", "His flag"], "answer": 1, "why": "Arjun drops the Gandiv.", "page": 3 },
+    { "type": "choice", "q": "What did Krishna give Arjun so he could see his true form?", "options": ["Divine sight", "A magic lamp", "A new chariot"], "answer": 0, "why": "\"I give you divine sight.\"", "page": 6 },
+    { "type": "choice", "q": "The form was bright like…", "options": ["A full moon", "A thousand suns blazing at once", "A small diya"], "answer": 1, "why": "Like a thousand suns blazing at once.", "page": 8 },
+    { "type": "choice", "q": "What did Krishna say he was?", "options": ["Time", "The sky", "The ocean"], "answer": 0, "why": "Krishna said: \"I am Time, the destroyer of worlds.\"", "page": 13 },
+    { "type": "order", "q": "Put the story in order.", "items": ["Arjun drops the Gandiv", "Krishna gives Arjun divine sight", "Arjun sees the terrifying mouths", "Arjun says \"Forgive me\""], "why": "Arjun saw the whole universe in Krishna and bowed to him." }
+  ]
+}

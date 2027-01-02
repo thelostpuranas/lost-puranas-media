@@ -1,0 +1,462 @@
+{
+  "eras": [
+    {
+      "id": "gods",
+      "title": "Age of the Gods",
+      "note": "Kailash and the heavens, before the great wars"
+    },
+    {
+      "id": "treta",
+      "title": "Treta Yuga",
+      "note": "The age of Ram, Hanuman and Ravan"
+    },
+    {
+      "id": "dvapara",
+      "title": "Dvapara Yuga",
+      "note": "The age of Krishna and the Pandavas"
+    }
+  ],
+  "stories": [
+    {
+      "id": "veerbhadra",
+      "era": "gods",
+      "title": "Veerbhadra",
+      "tagline": "Born of Shiva's Rage",
+      "age": "9+",
+      "tags": "Shiva Mahadev Sati Daksha Veerbhadra Kali",
+      "parts": [
+        {
+          "id": "veerbhadra",
+          "title": "Born of Shiva's Rage"
+        }
+      ]
+    },
+    {
+      "id": "nataraja",
+      "era": "gods",
+      "title": "Nataraja and Apasmara",
+      "tagline": "The Dance Over Ignorance",
+      "tags": "Shiva Mahadev Nataraja Apasmara Vishnu Mohini Patanjali",
+      "parts": [
+        {
+          "id": "nataraja",
+          "title": "The Dance Over Ignorance",
+          "cover": 12
+        }
+      ]
+    },
+    {
+      "id": "shiva-kali",
+      "era": "gods",
+      "title": "Why Shiva Lay Beneath Kali",
+      "tagline": "The rage no weapon could stop",
+      "age": "9+",
+      "tags": "Shiva Mahadev Kali Durga Raktabeej Devi",
+      "parts": [
+        {
+          "id": "shiva-kali",
+          "title": "Why Shiva Lay Beneath Kali",
+          "cover": 13
+        }
+      ]
+    },
+    {
+      "id": "markandeya",
+      "era": "gods",
+      "title": "Markandeya",
+      "tagline": "The Boy Who Defeated Death",
+      "tags": "Markandeya Yamraj Yama Shiva Mahadev Kalantaka",
+      "soon": [
+        2
+      ],
+      "parts": [
+        {
+          "id": "markandeya-1",
+          "title": "Part 1: The Hard Choice",
+          "cover": 6
+        },
+        {
+          "id": "markandeya-3",
+          "title": "Part 3: Kalantaka",
+          "cover": 8
+        }
+      ]
+    },
+    {
+      "id": "shani",
+      "era": "gods",
+      "title": "Why Shani Dev Limps",
+      "tagline": "The planet Ravan could not chain",
+      "tags": "Shani Ravan Meghnad Indrajit Narad Hanuman",
+      "parts": [
+        {
+          "id": "shani-1",
+          "title": "Part 1: The Broken Leg",
+          "cover": 2
+        },
+        {
+          "id": "shani-2",
+          "title": "Part 2: The Steps to the Throne",
+          "cover": 10
+        },
+        {
+          "id": "shani-3",
+          "title": "Part 3: Hanuman and Shani",
+          "cover": 14
+        }
+      ]
+    },
+    {
+      "id": "kaal-bhairav",
+      "era": "gods",
+      "title": "Kaal Bhairav",
+      "tagline": "The Fifth Head",
+      "age": "9+",
+      "tags": "Kaal Bhairav Bhairava Shiva Mahadev Brahma Kashi Varanasi Kapal Mochan Kotwal",
+      "parts": [
+        {
+          "id": "kaal-bhairav",
+          "title": "The Fifth Head",
+          "cover": 13
+        }
+      ]
+    },
+    {
+      "id": "tulsi-mahadev",
+      "era": "gods",
+      "title": "Why Tulsi Is Never Offered to Mahadev",
+      "tagline": "Vrinda's curse",
+      "age": "9+",
+      "tags": "Tulsi Vrinda Jalandhar Vishnu Shaligram Shiva Mahadev Parvati Indra Bel",
+      "parts": [
+        {
+          "id": "tulsi-mahadev",
+          "title": "Why Tulsi Is Never Offered to Mahadev",
+          "cover": 15
+        }
+      ]
+    },
+    {
+      "id": "vritrasur",
+      "era": "gods",
+      "title": "Vritrasur",
+      "tagline": "The asura who was the Lord's devotee",
+      "tags": "Vritrasur Vritra Vritrasura Indra Vajra Chitraketu Parvati Shiva Mahadev Narayan Vishnu Sankarshan bhakti",
+      "parts": [
+        {
+          "id": "vritrasur-1",
+          "title": "Part 1: Pick Up Your Vajra",
+          "cover": 8
+        },
+        {
+          "id": "vritrasur-2",
+          "title": "Part 2: Chitraketu's Curse",
+          "cover": 7
+        }
+      ]
+    },
+    {
+      "id": "golden-lanka",
+      "era": "treta",
+      "title": "Golden Lanka",
+      "tagline": "Parvati's Fire",
+      "tags": "Shiva Mahadev Parvati Vishwakarma Ravan Hanuman Lanka",
+      "parts": [
+        {
+          "id": "golden-lanka",
+          "title": "Parvati's Fire"
+        }
+      ]
+    },
+    {
+      "id": "ravan-chains",
+      "era": "treta",
+      "title": "Ravan in Chains",
+      "tagline": "The Thousand-Armed King",
+      "tags": "Ravan Kartavirya Arjun Sahasrarjun Pulastya Parashuram",
+      "parts": [
+        {
+          "id": "ravan-chains",
+          "title": "The Thousand-Armed King"
+        }
+      ]
+    },
+    {
+      "id": "bali-mayavi",
+      "era": "treta",
+      "title": "Bali and the Mayavi",
+      "tagline": "The Sealed Cave",
+      "tags": "Bali Vali Sugriv Sugreeva Mayavi Ruma Ram",
+      "parts": [
+        {
+          "id": "bali-mayavi",
+          "title": "The Sealed Cave"
+        }
+      ]
+    },
+    {
+      "id": "ahiravan",
+      "era": "treta",
+      "title": "Ahiravan",
+      "tagline": "King of Patala",
+      "tags": "Ahiravan Mahiravan Hanuman Panchmukhi Makardhwaj Vibhishan Ram Lakshman Ramayana",
+      "parts": [
+        {
+          "id": "ahiravan-1",
+          "title": "Part 1: King of Patala"
+        },
+        {
+          "id": "ahiravan-2",
+          "title": "Part 2: Makardhwaj"
+        },
+        {
+          "id": "ahiravan-3",
+          "title": "Part 3: Panchmukhi Hanuman"
+        }
+      ]
+    },
+    {
+      "id": "bhim-tail",
+      "era": "dvapara",
+      "title": "Bhim and the Old Monkey's Tail",
+      "tagline": "The tail he could not lift",
+      "tags": "Bhim Bheem Hanuman Draupadi Vayu Krishna Pandavas Mahabharata",
+      "parts": [
+        {
+          "id": "bhim-tail",
+          "title": "Bhim and the Old Monkey's Tail"
+        }
+      ]
+    },
+    {
+      "id": "banasura",
+      "era": "dvapara",
+      "title": "Banasura",
+      "tagline": "When Shiva Fought Krishna",
+      "tags": "Banasura Shiva Mahadev Krishna Usha Aniruddha Chitralekha",
+      "parts": [
+        {
+          "id": "banasura",
+          "title": "When Shiva Fought Krishna"
+        }
+      ]
+    },
+    {
+      "id": "brahma-friends",
+      "era": "dvapara",
+      "title": "When Brahma Hid Krishna's Friends",
+      "tagline": "Brahma tests the little cowherd",
+      "tags": "Krishna Brahma Balaram gopas cowherd Aghasura Vrindavan",
+      "soon": [
+        2
+      ],
+      "parts": [
+        {
+          "id": "brahma-friends-1",
+          "title": "Part 1: The Empty River Bank",
+          "cover": 2
+        }
+      ]
+    },
+    {
+      "id": "govardhan",
+      "era": "dvapara",
+      "title": "Govardhan",
+      "tagline": "The mountain on one finger",
+      "tags": "Govardhan Giriraj Krishna Indra Giridhari Govinda Annakut Braj Pulastya Dronachal Surabhi",
+      "parts": [
+        {
+          "id": "govardhan-1",
+          "title": "Part 1: Indra's Pride",
+          "cover": 11
+        },
+        {
+          "id": "govardhan-2",
+          "title": "Part 2: Seven Days, One Finger",
+          "cover": 6
+        },
+        {
+          "id": "govardhan-3",
+          "title": "Part 3: Why the Mountain Shrinks",
+          "cover": 8
+        }
+      ]
+    },
+    {
+      "id": "jaya-vijaya",
+      "era": "dvapara",
+      "title": "Jaya and Vijaya",
+      "tagline": "The gatekeepers' curse",
+      "tags": "Jaya Vijaya Kumaras Vishnu Shishupal Dantavakra Krishna",
+      "soon": [
+        1
+      ],
+      "parts": [
+        {
+          "id": "jaya-vijaya-2",
+          "title": "Part 2: Shishupal and Dantavakra"
+        }
+      ]
+    },
+    {
+      "id": "chiranjeevi",
+      "era": "dvapara",
+      "title": "The Chiranjeevi",
+      "tagline": "The eight whom death cannot touch",
+      "age": "9+",
+      "tags": "Chiranjeevi immortals Ashwatthama Hanuman Vibhishan Bali Vaman Parshuram Parashuram Vyas Kripacharya Markandeya Yamraj Krishna Kalki Mahabharata",
+      "parts": [
+        {
+          "id": "chiranjeevi",
+          "title": "The Chiranjeevi",
+          "cover": 5
+        }
+      ]
+    },
+    {
+      "id": "vishwaroop",
+      "era": "dvapara",
+      "title": "What Arjun Truly Saw",
+      "tagline": "Krishna's Vishwaroop on the battlefield",
+      "age": "9+",
+      "tags": "Vishwaroop Vishvarupa universal form Krishna Arjun Gita Kurukshetra Bhishma Drona Karn Mahabharata",
+      "parts": [
+        {
+          "id": "vishwaroop",
+          "title": "What Arjun Truly Saw",
+          "cover": 7
+        }
+      ]
+    },
+    {
+      "id": "anugita",
+      "era": "dvapara",
+      "title": "Arjun Forgot the Gita",
+      "tagline": "Krishna teaches the Anugita (Hindi)",
+      "age": "9+",
+      "tags": "Anugita Gita Arjun Krishna Dwarka Vishwaroop Mahabharata Hindi",
+      "parts": [
+        {
+          "id": "anugita",
+          "title": "Arjun Forgot the Gita",
+          "cover": 4
+        }
+      ]
+    },
+    {
+      "id": "danveer-karn",
+      "era": "dvapara",
+      "title": "Danveer Karn",
+      "tagline": "The great giver's last gift (Hindi)",
+      "age": "9+",
+      "tags": "Danveer Karn Karna Krishna Arjun Kurukshetra golden tooth daan Mahabharata Hindi",
+      "parts": [
+        {
+          "id": "danveer-karn",
+          "title": "Danveer Karn",
+          "cover": 7
+        }
+      ]
+    },
+    {
+      "id": "his-only-friend",
+      "era": "dvapara",
+      "title": "His Only Friend",
+      "tagline": "Duryodhan weeps for Karn (Hindi)",
+      "age": "9+",
+      "tags": "Duryodhan Karn Karna Shalya friendship Kurukshetra Mahabharata Hindi",
+      "parts": [
+        {
+          "id": "his-only-friend",
+          "title": "His Only Friend",
+          "cover": 8
+        }
+      ]
+    },
+    {
+      "id": "putradarshan",
+      "era": "dvapara",
+      "title": "The Night the Dead Came Back",
+      "tagline": "One night by the Ganga (Hindi)",
+      "age": "9+",
+      "tags": "Putradarshan Vyas Ganga Gandhari Kunti Karna Dhritarashtra Mahabharata Hindi",
+      "parts": [
+        {
+          "id": "putradarshan",
+          "title": "The Night the Dead Came Back",
+          "cover": 7
+        }
+      ]
+    },
+    {
+      "id": "swarg",
+      "era": "dvapara",
+      "title": "He Refused Heaven",
+      "tagline": "Yudhishthir and the dog (Hindi)",
+      "age": "7+",
+      "tags": "Swarg heaven Yudhishthir dog Dharma Indra Pandavas Himalaya Mahaprasthanika Mahabharata Hindi",
+      "parts": [
+        {
+          "id": "swarg",
+          "title": "He Refused Heaven",
+          "cover": 12
+        }
+      ]
+    },
+    {
+      "id": "kalki",
+      "era": "dvapara",
+      "title": "Kalki",
+      "tagline": "The last avatar's war against Kali",
+      "age": "9+",
+      "tags": "Kalki Vishnu avatar Ashwatthama Parshuram Parashurama Hanuman Kok Vikok Koka Vikoka Brahma Devdatt Satyug Saptarishi Kali Yug",
+      "parts": [
+        {
+          "id": "kalki-1",
+          "title": "Part 1: Parshuram's Last Disciple",
+          "cover": 9
+        },
+        {
+          "id": "kalki-2",
+          "title": "Part 2: Ashwatthama's Last Battle",
+          "cover": 14
+        }
+      ]
+    },
+    {
+      "id": "bhrigu",
+      "era": "gods",
+      "title": "Bhrigu's Test",
+      "tagline": "The sage who kicked Vishnu",
+      "age": "7+",
+      "tags": "Bhrigu Pariksha Vishnu Brahma Shiva Mahadev Parvati Lakshmi Trimurti Vaikunth Kailash Shrivatsa patience",
+      "parts": [
+        {
+          "id": "bhrigu",
+          "title": "Bhrigu's Test",
+          "cover": 9
+        }
+      ]
+    },
+    {
+      "id": "mrityudand",
+      "era": "treta",
+      "title": "Lakshman's Death Sentence",
+      "tagline": "The promise that cost Ram his brother",
+      "age": "9+",
+      "tags": "Mrityudand Lakshman Ram Kaal Durvasa Vashishtha Ayodhya Saryu Ramayana Uttara Kanda",
+      "parts": [
+        {
+          "id": "mrityudand",
+          "title": "Lakshman's Death Sentence",
+          "cover": 5
+        }
+      ]
+    }
+  ],
+  "latest": {
+    "date": "2027-01-01",
+    "story": "swarg",
+    "text": "New stories: He Refused Heaven, His Only Friend, The Night the Dead Came Back and Arjun Forgot the Gita. Watch now!"
+  }
+}

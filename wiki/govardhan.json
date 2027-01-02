@@ -1,0 +1,45 @@
+{
+  "summary": "The cowherds of Braj used to hold a yearly offering to Indra, king of heaven and god of rain. Young Krishna persuaded them to honour Govardhan hill, which fed their cows, instead. Angry, Indra sent a terrible storm, and Krishna lifted the whole hill on one finger and sheltered everyone under it for seven days. Indra's pride broke, and he and the cow Surabhi named Krishna Govinda. A later legend explains why the hill grows smaller: the sage Pulastya cursed it to shrink a little every day.",
+  "story": [
+    "Every year the people of Braj, Nanda Baba among them, prepared a great offering for Indra so that he would send rain for the crops and grass for the cows. Little Krishna asked his father whom the offering was for and why. The cowherds, he said, live from their cows, and the cows live from Govardhan hill, its grass, streams and shade. Why not honour the hill, the cows and the brahmins instead?",
+    "The elders agreed. They cooked a mountain of food, offered it to Govardhan, fed everyone, walked around the hill and decorated their cows. This feast, Annakut, is still celebrated as Govardhan Puja on the day after Diwali.",
+    "Indra was furious that a cowherd boy had turned Braj away from him. He sent the fiercest clouds of the end of the world. Thunder, lightning, hail and rain lashed Braj until the land flooded, and the frightened people and cows ran to Krishna for help.",
+    "Krishna went to Govardhan and lifted the whole hill with one hand, as easily as a child picks up a mushroom or holds an umbrella. He called everyone, with their cows, calves and belongings, to shelter beneath it. For seven days he held it up without moving, while the people forgot hunger and thirst watching him.",
+    "At last Indra saw that this was no ordinary child. He stopped the clouds, Krishna set the hill back in its place, and Indra came down from heaven, bowed at Krishna's feet and asked forgiveness. Surabhi, the heavenly cow, bathed Krishna with her milk, and Indra bathed him with heavenly waters, giving him the name Govinda, the protector of the cows.",
+    "Another legend, told in the Garga Samhita and in Braj tradition, explains why Govardhan is small today. Govardhan was the son of the great mountain Drona. The sage Pulastya asked to carry him to Kashi. Govardhan agreed on one condition: wherever the sage set him down, there he would stay. Passing over Braj, Govardhan longed to stay where Krishna would play, and grew so heavy that the sage set him down. When Govardhan refused to move again, Pulastya cursed him to shrink by the size of a sesame seed every day."
+  ],
+  "who": [
+    { "name": "Krishna", "about": "The young cowherd of Braj, an avatar of Vishnu, who lifted Govardhan to protect his people." },
+    { "name": "Indra", "about": "King of the gods and lord of rain and thunder, whose pride was humbled." },
+    { "name": "Nanda Baba", "about": "Krishna's foster father and the chief of the cowherds of Braj." },
+    { "name": "Surabhi", "about": "The divine wish-fulfilling cow, mother of all cows, who honoured Krishna after the storm." },
+    { "name": "Pulastya", "about": "One of the great sages, who, in the later legend, carried Govardhan and cursed it to shrink." }
+  ],
+  "places": [
+    { "name": "Govardhan hill", "about": "A low ridge near Mathura in Uttar Pradesh, also called Giriraj, about 21 km around." },
+    { "name": "Braj", "about": "The land around Mathura and Vrindavan where Krishna grew up among the cowherds." },
+    { "name": "Mansi Ganga", "about": "A sacred lake beside Govardhan said to have appeared from Krishna's mind." },
+    { "name": "Kashi", "about": "The holy city of Varanasi, where Pulastya wanted to take the mountain." }
+  ],
+  "meaning": [
+    "The story asks us to be grateful for what truly sustains us: the land, the water, the animals and the people around us, not only distant powers we fear.",
+    "It shows that real strength protects others and stays humble. Krishna did not punish Indra; when Indra bowed, he forgave him. The legend of the shrinking hill adds that choosing to stay near what you love can be greater than becoming big and famous."
+  ],
+  "versions": [
+    "The Bhagavata Purana (Canto 10, chapters 24 to 27) tells the stopping of the Indra offering, the lifting of Govardhan for seven days, and Indra and Surabhi honouring Krishna as Govinda. The Vishnu Purana and Harivamsa tell the same episode more briefly.",
+    "The curse of Pulastya and the hill shrinking 'a sesame seed a day' come from the Garga Samhita and Braj temple tradition, not from the Bhagavata Purana. The app's video tells it as 'it is believed', which matches how the tradition presents it.",
+    "Mansi Ganga, the 21 km parikrama and the worship of Govardhan stones (shilas), including the stone Chaitanya Mahaprabhu is said to have worshipped, are living Braj traditions rather than events in the Purana."
+  ],
+  "facts": [
+    "Govardhan Puja and Annakut are celebrated on the day after Diwali, when families make a 'mountain of food'.",
+    "Krishna is called Giridhari, 'holder of the mountain', and Govardhandhari because of this story.",
+    "Many pilgrims walk the Govardhan parikrama barefoot, and some do it by lying down full-length at every step.",
+    "The Bhagavata Purana says Krishna was seven years old when he lifted the hill."
+  ],
+  "sources": [
+    { "text": "Bhagavata Purana, Canto 10, chapters 24-27 (Vedabase)", "url": "https://vedabase.io/en/library/sb/10/25/" },
+    { "text": "Wikipedia: Govardhan Hill", "url": "https://en.wikipedia.org/wiki/Govardhan_Hill" },
+    { "text": "Wikipedia: Govardhan Puja", "url": "https://en.wikipedia.org/wiki/Govardhan_Puja" },
+    { "text": "Garga Samhita, Giriraj Khanda (legend of Pulastya's curse)", "url": "" }
+  ]
+}

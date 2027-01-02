@@ -1,0 +1,41 @@
+{
+  "summary": "On his campaign to conquer the world, Ravan reached Mahishmati on the Narmada. King Kartavirya Arjun, who had a thousand arms, held back the river while bathing and disturbed Ravan's Shiva worship. Ravan attacked, but the king defeated and imprisoned him until Rishi Pulastya came to ask for his release.",
+  "story": [
+    "Ravan set out to conquer the earth, and one king after another bowed before him. At last he came to the banks of the Narmada, near the city of Mahishmati.",
+    "The king of Mahishmati was Kartavirya Arjun of the Haihaya line, famed for his thousand arms. That day he was playing in the river with his queens.",
+    "Not far away, Ravan sat on the riverbank worshipping Shiva. Kartavirya spread his thousand arms across the water and held back the Narmada. The river turned and rushed backwards, and its waves swept away Ravan's offerings.",
+    "Furious, Ravan charged at the king. Kartavirya fought back with maces in his many hands, scattered Ravan's army, and caught Ravan himself as easily as a person might catch a small creature. Ravan, who had frightened the gods, was bound and kept as a prisoner in Mahishmati.",
+    "The news reached Rishi Pulastya, Ravan's grandfather. He came to Mahishmati, and at his request Kartavirya set Ravan free.",
+    "So the conqueror of heaven was humbled by a king of the earth. Kartavirya himself would later fall to Parashuram."
+  ],
+  "who": [
+    { "name": "Ravan", "about": "The rakshasa king of Lanka on a campaign of conquest." },
+    { "name": "Kartavirya Arjun", "about": "The thousand-armed Haihaya king of Mahishmati who defeats and chains Ravan." },
+    { "name": "Rishi Pulastya", "about": "Ravan's grandfather, who secures his release." },
+    { "name": "Parashuram", "about": "The warrior-sage avatar of Vishnu who later kills Kartavirya." }
+  ],
+  "places": [
+    { "name": "Mahishmati", "about": "Kartavirya's capital on the Narmada; scholars disagree whether it was present-day Maheshwar or Mandhata island (Omkareshwar)." },
+    { "name": "Narmada", "about": "The sacred river whose flow Kartavirya held back with his arms." }
+  ],
+  "meaning": [
+    "Pride always meets someone stronger. Ravan believed no one could stand against him, yet a human king caught him in a moment. The story also shows that respect for elders and sages can end even a bitter quarrel."
+  ],
+  "versions": [
+    "The story is told in the Uttara Kanda of the Ramayana, a book many scholars do not count as part of Valmiki's original epic. Some accounts say the young Ravan was singing hymns to Shiva when the river disturbed him; the app shows him worshipping a Shivling with flowers.",
+    "The Vayu Purana tells it differently: there Kartavirya takes Ravan prisoner in Lanka itself, and Ravan is only freed after Parashuram kills Kartavirya.",
+    "Many Puranas describe Kartavirya as a devotee of the sage Dattatreya, who favoured him."
+  ],
+  "facts": [
+    "Kartavirya Arjun belonged to the Haihaya dynasty.",
+    "In one account Ravan was confined in a corner of Mahishmati city.",
+    "Kartavirya was later killed by Parashuram, the axe-bearing avatar of Vishnu.",
+    "Whether Mahishmati was today's Maheshwar or Omkareshwar is still debated by historians."
+  ],
+  "sources": [
+    { "text": "Ramayana, Uttara Kanda", "url": "" },
+    { "text": "Vayu Purana (Kartavirya and Ravan)", "url": "" },
+    { "text": "Wikipedia: Kartavirya Arjuna", "url": "https://en.wikipedia.org/wiki/Kartavirya_Arjuna" },
+    { "text": "Wikipedia: Mahishmati", "url": "https://en.wikipedia.org/wiki/Mahishmati" }
+  ]
+}

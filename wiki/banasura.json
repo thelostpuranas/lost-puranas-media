@@ -1,0 +1,43 @@
+{
+  "summary": "Banasura, the thousand-armed son of King Bali, was such a great devotee of Shiva that Mahadev promised to guard his city. When Banasura imprisoned Krishna's grandson Aniruddha, who loved his daughter Usha, Krishna came to free him and Shiva himself fought Krishna. Krishna cut off most of Banasura's arms but spared his life at Shiva's request, and Usha and Aniruddha were married.",
+  "story": [
+    "Banasura was the eldest son of King Bali, the generous asura king. He ruled the city of Shonitapura and was a deep devotee of Shiva. Pleased with him, Mahadev blessed him and promised to protect his city himself. But Banasura grew proud of his thousand arms. He told Shiva that no one was left who could give him a real fight. Shiva replied that the day the flag on his palace fell, he would meet a warrior equal to Shiva himself.",
+    "Banasura's daughter Usha once dreamt of a handsome young prince and fell in love with him, though she did not know who he was. Her clever friend Chitralekha, who had magic powers, drew pictures of many princes until Usha pointed to one: Aniruddha, grandson of Krishna, living far away in Dwarka. Chitralekha flew through the sky by night and brought Aniruddha to Usha's palace, where the two lived happily in secret.",
+    "When Banasura discovered them, he was furious. Aniruddha fought bravely with an iron club, but Banasura captured him and bound him. At that time the flag on Banasura's palace broke and fell, just as Shiva had said.",
+    "Narada carried the news to Dwarka. Krishna, Balaram and the Yadava army marched to Shonitapura and surrounded it. True to his promise, Shiva came out to defend the city, with his son Kartikeya and his ganas. A huge battle began. Shiva and Krishna answered weapon with weapon. At last Krishna used a weapon that made Shiva yawn and grow drowsy, and the battle turned.",
+    "Then Banasura himself attacked with all his arms. Krishna's Sudarshan Chakra began cutting them away, one after another. Shiva came forward and asked Krishna to spare his devotee. Krishna agreed. He said he would never kill a descendant of his devotee Prahlad, left Banasura with four arms, and said that he and Shiva were not truly separate.",
+    "Humbled, Banasura bowed to Krishna. Usha and Aniruddha were married with great joy and went to Dwarka together, and Banasura became one of Shiva's close attendants."
+  ],
+  "who": [
+    { "name": "Banasura", "about": "The thousand-armed asura king of Shonitapura, son of Bali and a great devotee of Shiva." },
+    { "name": "Shiva (Mahadev)", "about": "Banasura's lord, who keeps his promise to protect the city even against Krishna." },
+    { "name": "Shri Krishna", "about": "Aniruddha's grandfather, who comes to rescue him and defeats Banasura." },
+    { "name": "Usha", "about": "Banasura's daughter, who falls in love with Aniruddha after seeing him in a dream." },
+    { "name": "Aniruddha", "about": "Krishna's grandson, son of Pradyumna, carried secretly to Usha's palace." },
+    { "name": "Chitralekha", "about": "Usha's magical friend who draws the prince's portrait and brings him to her." }
+  ],
+  "places": [
+    { "name": "Shonitapura", "about": "Banasura's capital city, which local tradition links with Tezpur in Assam." },
+    { "name": "Dwarka", "about": "Krishna's city by the sea, home of Aniruddha." }
+  ],
+  "meaning": [
+    "The story shows that devotion does not protect pride. Shiva keeps his word to Banasura, yet the war is really about humbling a devotee who had become arrogant.",
+    "It is also a famous story of Hari and Hara, Vishnu and Shiva, being one. They fight on opposite sides, yet neither truly wishes harm to the other, and in the end the devotee is protected by both."
+  ],
+  "versions": [
+    "The story is told in the Bhagavata Purana (Canto 10, chapters 62-63), the Harivamsa (Vishnu Parva) and the Vishnu Purana. Details differ between them: some tellings say Shiva gave Banasura his thousand arms, and some say Parvati blessed Usha that she would see her husband in a dream.",
+    "In the Bhagavata Purana, Shiva praises Krishna and asks him to spare Banasura. The moment of Hari and Hara embracing on the battlefield, shown in the app's video, is a devotional retelling rather than the scripture's words. The video also leaves out the two fever-spirits (jvaras) sent by Shiva and Krishna, who fight each other in the Purana."
+  ],
+  "facts": [
+    "Agnigarh hill in Tezpur, Assam, is linked by local tradition to the fort where Usha was kept.",
+    "Banasura is the son of King Bali and the great-grandson of Prahlad, which is one reason Krishna spares him.",
+    "Chitralekha's name means 'beautiful picture', fitting her skill at drawing the prince's portrait.",
+    "The love story of Usha and Aniruddha is a favourite subject of traditional drama in Assam and Odisha."
+  ],
+  "sources": [
+    { "text": "Bhagavata Purana, Canto 10, chapters 62-63", "url": "" },
+    { "text": "Harivamsa, Vishnu Parva (Bana episode)", "url": "" },
+    { "text": "Wikipedia: Banasura", "url": "https://en.wikipedia.org/wiki/Banasura" },
+    { "text": "Wikipedia: Tezpur", "url": "https://en.wikipedia.org/wiki/Tezpur" }
+  ]
+}

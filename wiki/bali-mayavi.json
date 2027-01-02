@@ -1,0 +1,39 @@
+{
+  "summary": "The asura Mayavi challenged Bali, king of Kishkindha, at midnight and fled into a cave. Bali told his brother Sugriv to guard the entrance; after a year, blood flowed out and Sugriv, thinking Bali dead, sealed the cave. Bali returned alive, believed Sugriv had betrayed him, and drove him out of the kingdom.",
+  "story": [
+    "Bali, son of Indra, ruled the vanar kingdom of Kishkindha. He was so strong that even Ravan had been beaten by him. His younger brother Sugriv served him faithfully.",
+    "One midnight, the asura Mayavi, son of the asura architect Maya, came to the city gates roaring and challenging Bali to fight. Bali's wives and Sugriv begged him not to go, but Bali rushed out, and Sugriv followed.",
+    "When Mayavi saw both brothers coming, he grew afraid and ran, slipping into a deep cave hidden in the grass. Bali told Sugriv to wait at the mouth and let nothing come out, then went in after the asura.",
+    "Sugriv waited a whole year. Then foaming blood poured from the cave, and he heard the roars of asuras but no voice of his brother. Grief-stricken and sure Bali was dead, Sugriv blocked the cave with a huge rock so the demon could not escape, and went home. The ministers made him king.",
+    "But Bali had killed Mayavi. Finding the way blocked, he broke through and came home to see Sugriv on the throne. Sugriv bowed and explained, but Bali believed his brother had trapped him on purpose to seize the kingdom.",
+    "Bali drove Sugriv out and took his wife Ruma. Sugriv fled to Rishyamukha mountain, where Bali could not follow, and it was there he later met Shri Ram."
+  ],
+  "who": [
+    { "name": "Bali", "about": "The mighty vanar king of Kishkindha, son of Indra." },
+    { "name": "Sugriv", "about": "Bali's younger brother, son of Surya, who guards the cave and is later exiled." },
+    { "name": "Mayavi", "about": "A fierce asura who challenges Bali at midnight; the app calls him a son of Maya." },
+    { "name": "Ruma", "about": "Sugriv's wife, taken by Bali." }
+  ],
+  "places": [
+    { "name": "Kishkindha", "about": "The vanar kingdom ruled by Bali." },
+    { "name": "Rishyamukha", "about": "The mountain where Sugriv took refuge, the one place Bali could not enter because of the sage Matang's curse." }
+  ],
+  "meaning": [
+    "A misunderstanding can break even the closest bond. Sugriv acted out of grief and Bali out of anger, and neither listened to the other. The story shows how quickly suspicion and pride can turn love into enmity, and why patience before judging matters."
+  ],
+  "versions": [
+    "The story is in the Valmiki Ramayana, Kishkindha Kanda, told by Sugriv to Ram, so we hear it from Sugriv's side. In his account Sugriv waited more than a year.",
+    "The app adds that Mayavi was the son of Maya, the asura architect; the sources we checked simply call him a fierce asura."
+  ],
+  "facts": [
+    "In Sanskrit tellings the brothers are called Vali and Sugriva.",
+    "Sugriv was the son of Surya, the sun god, while Bali was the son of Indra.",
+    "Bali could not enter Rishyamukha mountain because of a curse from the sage Matang.",
+    "Sugriv won back his wife Ruma after Bali's death."
+  ],
+  "sources": [
+    { "text": "Valmiki Ramayana, Kishkindha Kanda", "url": "" },
+    { "text": "Wikipedia: Vali (Ramayana)", "url": "https://en.wikipedia.org/wiki/Vali_(Ramayana)" },
+    { "text": "Wikipedia: Sugriva", "url": "https://en.wikipedia.org/wiki/Sugriva" }
+  ]
+}

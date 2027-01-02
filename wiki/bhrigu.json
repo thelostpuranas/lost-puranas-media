@@ -1,0 +1,38 @@
+{
+  "summary": "Bhrigu was one of the great sages, a son of Brahma. The Bhagavata Purana tells how the sages, gathered for a yagya on the banks of the Saraswati, sent Bhrigu to find out which of the Trimurti was the greatest. He tested Brahma, Shiva and Vishnu, and only Vishnu answered an insult with humility.",
+  "story": [
+    "The sages performing a long yagya argued about who was the greatest of Brahma, Vishnu and Shiva, and chose Bhrigu to find out.",
+    "Bhrigu went to his father Brahma and did not bow or praise him. Brahma grew angry, but held back because Bhrigu was his son.",
+    "At Kailash, Shiva rose happily to embrace his brother's son, but Bhrigu turned away and spoke harshly. Shiva raised his trident in anger, and Parvati calmed him.",
+    "At Vaikuntha, Bhrigu found Vishnu lying with Lakshmi and kicked him on the chest. Vishnu rose, bowed, pressed the sage's foot, and said the touch of his foot had made him holy; he would keep its mark on his chest.",
+    "Bhrigu returned and told the sages, who agreed that Vishnu, full of patience and goodness, was the greatest."
+  ],
+  "who": [
+    { "name": "Bhrigu", "about": "A great sage, one of Brahma's mind-born sons." },
+    { "name": "Brahma", "about": "The creator god, Bhrigu's father." },
+    { "name": "Shiva (Mahadev)", "about": "The god of Kailash, who raised his trident in anger." },
+    { "name": "Parvati", "about": "Shiva's wife, who calmed him." },
+    { "name": "Vishnu", "about": "The protector god, who answered the kick with humility." },
+    { "name": "Lakshmi", "about": "Vishnu's wife; the chest Bhrigu kicked is said to be her home." }
+  ],
+  "places": [
+    { "name": "Kailash", "about": "Shiva's mountain home." },
+    { "name": "Vaikuntha", "about": "Vishnu's home." }
+  ],
+  "meaning": [
+    "The story teaches that true greatness shows in patience and humility, not in power.",
+    "All three gods are forms of one supreme god; the test shows the quality each one stands for."
+  ],
+  "versions": [
+    "The main telling is in the Bhagavata Purana, book 10, chapter 89.",
+    "In a popular later story, Lakshmi was hurt that Bhrigu kicked the chest where she lives, left Vaikuntha, and Vishnu followed her to earth as Venkateswara. The video hints at this as the next part."
+  ],
+  "facts": [
+    "The mark on Vishnu's chest, the Shrivatsa, is often said to be Bhrigu's footprint.",
+    "The Bhrigu Samhita, a famous astrology book, is named after this sage."
+  ],
+  "sources": [
+    { "text": "Wikipedia: Bhrigu", "url": "https://en.wikipedia.org/wiki/Bhrigu" },
+    { "text": "Bhagavata Purana 10.89 (vedabase)", "url": "https://vedabase.io/en/library/sb/10/89/" }
+  ]
+}

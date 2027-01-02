@@ -1,0 +1,46 @@
+{
+  "summary": "The Anugita is a teaching in the Ashvamedhika Parva of the Mahabharata. After the war, Arjuna admits he has forgotten the Bhagavad Gita, and Krishna, saying it cannot be repeated the same way, teaches him again through old stories.",
+  "story": [
+    "After the war, Krishna prepared to return to Dwarka.",
+    "Arjuna told him that he had forgotten the teaching given at Kurukshetra.",
+    "Krishna was saddened that Arjuna had not kept it, and said he could not speak it again in that same way.",
+    "Instead he told ancient dialogues, such as one between a brahmin and his wife, that carry the same truths. This is the Anugita."
+  ],
+  "who": [
+    {
+      "name": "Arjuna",
+      "about": "The Pandava archer to whom Krishna spoke the Gita."
+    },
+    {
+      "name": "Krishna",
+      "about": "Arjuna's friend and charioteer, an avatar of Vishnu."
+    }
+  ],
+  "places": [
+    {
+      "name": "Hastinapura",
+      "about": "The Kuru capital, where the talk took place after the war."
+    },
+    {
+      "name": "Dwarka",
+      "about": "Krishna's city by the sea."
+    }
+  ],
+  "meaning": [
+    "Wisdom has to be looked after, or it is lost.",
+    "A true teacher and friend keeps finding new ways to help."
+  ],
+  "versions": [
+    "The Anugita is found in the Ashvamedhika Parva (book 14) of the Mahabharata."
+  ],
+  "facts": [
+    "Anu means after: the Anugita is the teaching that came after the Gita.",
+    "The video is narrated in Hindi with English captions."
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia: Anugita",
+      "url": "https://en.wikipedia.org/wiki/Anugita"
+    }
+  ]
+}
